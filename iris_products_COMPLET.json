@@ -1,0 +1,1796 @@
+[
+  {
+    "name": "Produit sans nom",
+    "price": 0,
+    "regular_price": 0,
+    "description": "Ordinateur portable Produit sans nom. Performances optimales pour tous vos besoins.",
+    "reference": "REF_1761130378673_0",
+    "images": [],
+    "availability": 1,
+    "url": ""
+  },
+  {
+    "name": "Toutes les catégories\n\t\t\t\t\t\tkeyboard_arrow_down",
+    "price": 0,
+    "regular_price": 0,
+    "description": "Ordinateur portable Toutes les catégories\n\t\t\t\t\t\tkeyboard_arrow_down. Performances optimales pour tous vos besoins.",
+    "reference": "REF_1761130378673_1",
+    "images": [],
+    "availability": 1,
+    "url": ""
+  },
+  {
+    "name": "Epson EcoTank L3250 Imprimante multifonction à réservoirs...",
+    "price": 1769,
+    "regular_price": 1769,
+    "description": "Ordinateur portable Epson EcoTank L3250 Imprimante multifonction à réservoirs.... Performances optimales pour tous vos besoins.",
+    "reference": "REF13770",
+    "images": [
+      "https://www.iris.ma/58219-home_default/epson-ecotank-l3250-imprimante-multifonction-a-reservoirs-rechargeables-c11cj67408.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/13770-epson-ecotank-l3250-imprimante-multifonction-a-reservoirs-rechargeables-c11cj67408.html"
+  },
+  {
+    "name": "Canon PIXMA G3430 Imprimante multifonction à réservoirs...",
+    "price": 1699,
+    "regular_price": 1699,
+    "description": "Ordinateur portable Canon PIXMA G3430 Imprimante multifonction à réservoirs.... Performances optimales pour tous vos besoins.",
+    "reference": "REF15905",
+    "images": [
+      "https://www.iris.ma/204534-home_default/imprimante-multifonction-a-reservoirs-rechargeables-canon-pixma-g3430-5989c009aa.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15905-imprimante-multifonction-a-reservoirs-rechargeables-canon-pixma-g3430-5989c009aa.html"
+  },
+  {
+    "name": "Ordinateur tout-en-un HP ProOne 240 G10 (9H6E5ET)",
+    "price": 9599,
+    "regular_price": 9599,
+    "description": "Ordinateur portable Ordinateur tout-en-un HP ProOne 240 G10 (9H6E5ET). Performances optimales pour tous vos besoins.",
+    "reference": "REF22743",
+    "images": [
+      "https://www.iris.ma/107455-home_default/ordinateur-tout-en-un-hp-proone-240-g10-9h6e5et.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/22743-ordinateur-tout-en-un-hp-proone-240-g10-9h6e5et.html"
+  },
+  {
+    "name": "Ordinateur Tout-en-un Lenovo ThinkCentre neo 50a 27 Gen 5...",
+    "price": 13299,
+    "regular_price": 13299,
+    "description": "Ordinateur portable Ordinateur Tout-en-un Lenovo ThinkCentre neo 50a 27 Gen 5.... Performances optimales pour tous vos besoins.",
+    "reference": "REF45505",
+    "images": [
+      "https://www.iris.ma/192721-home_default/lenovo-thinkcentre-neo-50a-27-gen-5.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/45505-lenovo-thinkcentre-neo-50a-27-gen-5.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad Slim 3 15IRH10...",
+    "price": 6699,
+    "regular_price": 6699,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad Slim 3 15IRH10.... Performances optimales pour tous vos besoins.",
+    "reference": "REF37196",
+    "images": [
+      "https://www.iris.ma/166641-home_default/ordinateur-portable-lenovo-ideapad-slim-3-15irh10-83k100fdfe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/37196-ordinateur-portable-lenovo-ideapad-slim-3-15irh10-83k100fdfe.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo V15 G2 IJL (82QY00PEFE)",
+    "price": 2999,
+    "regular_price": 2999,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo V15 G2 IJL (82QY00PEFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF24970",
+    "images": [
+      "https://www.iris.ma/118938-home_default/ordinateur-portable-lenovo-v15-g2-ijl-82qy00pefe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24970-ordinateur-portable-lenovo-v15-g2-ijl-82qy00pefe.html"
+  },
+  {
+    "name": "Tablette Graphique One by Wacom Moyenne - USB (CTL-672-S)",
+    "price": 670,
+    "regular_price": 670,
+    "description": "Ordinateur portable Tablette Graphique One by Wacom Moyenne - USB (CTL-672-S). Performances optimales pour tous vos besoins.",
+    "reference": "REF10315",
+    "images": [
+      "https://www.iris.ma/54882-home_default/tablette-graphique-one-by-wacom-m.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/10315-tablette-graphique-one-by-wacom-m.html"
+  },
+  {
+    "name": "Tablette Graphique One by Wacom Petite - USB (CTL-472-S)",
+    "price": 480,
+    "regular_price": 480,
+    "description": "Ordinateur portable Tablette Graphique One by Wacom Petite - USB (CTL-472-S). Performances optimales pour tous vos besoins.",
+    "reference": "REF10313",
+    "images": [
+      "https://www.iris.ma/54879-home_default/tablette-graphique-one-by-wacom-s.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/10313-tablette-graphique-one-by-wacom-s.html"
+  },
+  {
+    "name": "Onduleur Line-interactive Eaton 5E Gen2 5E1600UI USB -...",
+    "price": 1809,
+    "regular_price": 1809,
+    "description": "Ordinateur portable Onduleur Line-interactive Eaton 5E Gen2 5E1600UI USB -.... Performances optimales pour tous vos besoins.",
+    "reference": "REF16335",
+    "images": [
+      "https://www.iris.ma/111685-home_default/onduleur-line-interactive-eaton-5e-1600-usb-900-w-1600-va-6-prises-c13-5e1600ui.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/16335-onduleur-line-interactive-eaton-5e-1600-usb-900-w-1600-va-6-prises-c13-5e1600ui.html"
+  },
+  {
+    "name": "Onduleur Line-interactive Eaton Ellipse PRO ELP1600FR -...",
+    "price": 3999,
+    "regular_price": 3999,
+    "description": "Ordinateur portable Onduleur Line-interactive Eaton Ellipse PRO ELP1600FR -.... Performances optimales pour tous vos besoins.",
+    "reference": "REF4400",
+    "images": [
+      "https://www.iris.ma/54788-home_default/onduleur-line-interactive-eaton-ellipse-pro-1600-fr-1600-va-elp1600fr.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/4400-onduleur-line-interactive-eaton-ellipse-pro-1600-fr-1600-va-elp1600fr.html"
+  },
+  {
+    "name": "Kaspersky Plus (équivalent à Internet Security) - 1 Poste...",
+    "price": 122,
+    "regular_price": 122,
+    "description": "Ordinateur portable Kaspersky Plus (équivalent à Internet Security) - 1 Poste.... Performances optimales pour tous vos besoins.",
+    "reference": "REF15260",
+    "images": [
+      "https://www.iris.ma/66206-home_default/kaspersky-plus-1-poste-1-an-kl10428bafs-ffpmag.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15260-kaspersky-plus-1-poste-1-an-kl10428bafs-ffpmag.html"
+  },
+  {
+    "name": "Microsoft 365 Famille Français - abonnement 12 mois pour...",
+    "price": 972,
+    "regular_price": 972,
+    "description": "Ordinateur portable Microsoft 365 Famille Français - abonnement 12 mois pour.... Performances optimales pour tous vos besoins.",
+    "reference": "REF39247",
+    "images": [
+      "https://www.iris.ma/172139-home_default/microsoft-office-365-famille-francais-1-an-6gq-01574.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/39247-microsoft-office-365-famille-francais-1-an-6gq-01574.html"
+  },
+  {
+    "name": "Écran 27\" Full HD Dell P2725H (P2725H-3Y)",
+    "price": 2399,
+    "regular_price": 2399,
+    "description": "Ordinateur portable Écran 27\" Full HD Dell P2725H (P2725H-3Y). Performances optimales pour tous vos besoins.",
+    "reference": "REF23871",
+    "images": [
+      "https://www.iris.ma/113225-home_default/ecran-27-full-hd-dell-p2725h-p2725h-3y.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/23871-ecran-27-full-hd-dell-p2725h-p2725h-3y.html"
+  },
+  {
+    "name": "Écran 24\" Full HD Samsung S30GD (LS24D300GAUXEN)",
+    "price": 1199,
+    "regular_price": 1199,
+    "description": "Ordinateur portable Écran 24\" Full HD Samsung S30GD (LS24D300GAUXEN). Performances optimales pour tous vos besoins.",
+    "reference": "REF37220",
+    "images": [
+      "https://www.iris.ma/166780-home_default/ecran-gaming-24-full-hd-samsung-s30gd-ls24d300gauxen.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/37220-ecran-gaming-24-full-hd-samsung-s30gd-ls24d300gauxen.html"
+  },
+  {
+    "name": "EPSON CO-W01 Vidéoprojecteur WXGA (V11HA86040)",
+    "price": 4269,
+    "regular_price": 4269,
+    "description": "Ordinateur portable EPSON CO-W01 Vidéoprojecteur WXGA (V11HA86040). Performances optimales pour tous vos besoins.",
+    "reference": "REF14599",
+    "images": [
+      "https://www.iris.ma/63188-home_default/epson-co-w01-videoprojecteur-wxga-v11ha86040.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/14599-epson-co-w01-videoprojecteur-wxga-v11ha86040.html"
+  },
+  {
+    "name": "EPSON CO-FH02 Vidéoprojecteur Full HD 1080p (V11HA85040)",
+    "price": 6999,
+    "regular_price": 6999,
+    "description": "Ordinateur portable EPSON CO-FH02 Vidéoprojecteur Full HD 1080p (V11HA85040). Performances optimales pour tous vos besoins.",
+    "reference": "REF15850",
+    "images": [
+      "https://www.iris.ma/68733-home_default/epson-co-fh02-videoprojecteur-full-hd-1080p-v11ha85040.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15850-epson-co-fh02-videoprojecteur-full-hd-1080p-v11ha85040.html"
+  },
+  {
+    "name": "Apple MacBook Air M1 13 pouces (2020) (MGN63FN/A)",
+    "price": 9299,
+    "regular_price": 9299,
+    "description": "Ordinateur portable Apple MacBook Air M1 13 pouces (2020) (MGN63FN/A). Performances optimales pour tous vos besoins.",
+    "reference": "REF47013",
+    "images": [
+      "https://www.iris.ma/205104-home_default/apple-macbook-air-m1-13-pouces-2020-mgn63fn-a.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/47013-apple-macbook-air-m1-13-pouces-2020-mgn63fn-a.html"
+  },
+  {
+    "name": "Concentrateur HP multiport USB-C 7 en 1 (50H98AA)",
+    "price": 1129,
+    "regular_price": 1129,
+    "description": "Ordinateur portable Concentrateur HP multiport USB-C 7 en 1 (50H98AA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46995",
+    "images": [
+      "https://www.iris.ma/205069-home_default/concentrateur-hp-multiport-usb-c-7-en-1-50h98aa.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46995-concentrateur-hp-multiport-usb-c-7-en-1-50h98aa.html"
+  },
+  {
+    "name": "Clavier gaming filaire Logitech G515 TKL - USB - QWERTY...",
+    "price": 1119,
+    "regular_price": 1119,
+    "description": "Ordinateur portable Clavier gaming filaire Logitech G515 TKL - USB - QWERTY.... Performances optimales pour tous vos besoins.",
+    "reference": "REF46994",
+    "images": [
+      "https://www.iris.ma/205060-home_default/clavier-gaming-filaire-logitech-g515-tkl-usb-qwerty-920-012872.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46994-clavier-gaming-filaire-logitech-g515-tkl-usb-qwerty-920-012872.html"
+  },
+  {
+    "name": "Tête d'impression IntelliSEAQ 203dpi I-4212e. I-Class...",
+    "price": 3769,
+    "regular_price": 3769,
+    "description": "Ordinateur portable Tête d'impression IntelliSEAQ 203dpi I-4212e. I-Class.... Performances optimales pour tous vos besoins.",
+    "reference": "REF46993",
+    "images": [
+      "https://www.iris.ma/205056-home_default/tete-dimpression-intelliseaq-203dpi-i-4212e-i-class-phd20-2278-01.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46993-tete-dimpression-intelliseaq-203dpi-i-4212e-i-class-phd20-2278-01.html"
+  },
+  {
+    "name": "Écran 23.8\" Full HD HP S3 Pro 324pf (9U5J5AS)",
+    "price": 1899,
+    "regular_price": 1899,
+    "description": "Ordinateur portable Écran 23.8\" Full HD HP S3 Pro 324pf (9U5J5AS). Performances optimales pour tous vos besoins.",
+    "reference": "REF46992",
+    "images": [
+      "https://www.iris.ma/205051-home_default/ecran-238-full-hd-hp-s3-pro-324pf-9u5j5as.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46992-ecran-238-full-hd-hp-s3-pro-324pf-9u5j5as.html"
+  },
+  {
+    "name": "Écouteurs Bluetooth Samsung Galaxy Buds Core\n                    \n                                                                     Couleur-Noir",
+    "price": 555,
+    "regular_price": 555,
+    "description": "Ordinateur portable Écouteurs Bluetooth Samsung Galaxy Buds Core\n                    \n                                                                     Couleur-Noir. Performances optimales pour tous vos besoins.",
+    "reference": "REF46990",
+    "images": [
+      "https://www.iris.ma/205033-home_default/ecouteurs-bluetooth-samsung-galaxy-buds-core.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46990-ecouteurs-bluetooth-samsung-galaxy-buds-core-2874.html#/6-couleur-noir"
+  },
+  {
+    "name": "Tablette Samsung Galaxy Tab S11 Ultra 5G (16GB / 1To)",
+    "price": 18499,
+    "regular_price": 18499,
+    "description": "Ordinateur portable Tablette Samsung Galaxy Tab S11 Ultra 5G (16GB / 1To). Performances optimales pour tous vos besoins.",
+    "reference": "REF46989",
+    "images": [
+      "https://www.iris.ma/205030-home_default/tablette-samsung-galaxy-tab-s11-ultra-5g-16gb-1to.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46989-tablette-samsung-galaxy-tab-s11-ultra-5g-16gb-1to.html"
+  },
+  {
+    "name": "Tablette Samsung Galaxy Tab S11 Ultra 5G (12GB / 512Go)",
+    "price": 16299,
+    "regular_price": 16299,
+    "description": "Ordinateur portable Tablette Samsung Galaxy Tab S11 Ultra 5G (12GB / 512Go). Performances optimales pour tous vos besoins.",
+    "reference": "REF46988",
+    "images": [
+      "https://www.iris.ma/205021-home_default/tablette-samsung-galaxy-tab-s11-ultra-5g-12gb-512go-14-6-mediatek-3nm-ap-12go-512go-5g-ds-cam-av-12mpx-uw-cam-ar-13mpx-gris.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46988-tablette-samsung-galaxy-tab-s11-ultra-5g-12gb-512go-14-6-mediatek-3nm-ap-12go-512go-5g-ds-cam-av-12mpx-uw-cam-ar-13mpx-gris.html"
+  },
+  {
+    "name": "Tablette Samsung Galaxy Tab S11 5G (12GB / 256Go)",
+    "price": 11099,
+    "regular_price": 11099,
+    "description": "Ordinateur portable Tablette Samsung Galaxy Tab S11 5G (12GB / 256Go). Performances optimales pour tous vos besoins.",
+    "reference": "REF46987",
+    "images": [
+      "https://www.iris.ma/205006-home_default/tablette-samsung-galaxy-tab-s11-5g-12gb-256go-sm-x736bzsemwd.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46987-tablette-samsung-galaxy-tab-s11-5g-12gb-256go-sm-x736bzsemwd.html"
+  },
+  {
+    "name": "Tablette Samsung Galaxy Tab S11 5G (12GB / 512Go)\n                    \n                                                                     Couleur-Gris",
+    "price": 12499,
+    "regular_price": 12499,
+    "description": "Ordinateur portable Tablette Samsung Galaxy Tab S11 5G (12GB / 512Go)\n                    \n                                                                     Couleur-Gris. Performances optimales pour tous vos besoins.",
+    "reference": "REF46986",
+    "images": [
+      "https://www.iris.ma/204989-home_default/tablette-samsung-galaxy-tab-s11-5g-12gb-512go-11-mediatek-12-go-512-go-5g-ds-cam-av-12-mpx-uw-mpx-cam-ar-13mpx-gris-12m.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46986-tablette-samsung-galaxy-tab-s11-5g-12gb-512go-11-mediatek-12-go-512-go-5g-ds-cam-av-12-mpx-uw-mpx-cam-ar-13mpx-gris-12m-2872.html#/59-couleur-gris"
+  },
+  {
+    "name": "Tablette Samsung Galaxy Tab A11 Lite 4G (4GB / 64Go)",
+    "price": 1899,
+    "regular_price": 1899,
+    "description": "Ordinateur portable Tablette Samsung Galaxy Tab A11 Lite 4G (4GB / 64Go). Performances optimales pour tous vos besoins.",
+    "reference": "REF46985",
+    "images": [
+      "https://www.iris.ma/204981-home_default/tablette-samsung-galaxy-tab-a11-8-7-helio-g99-4-go-64-go-4g-cam-av-5mpx-mpx-cam-ar-8mpx-gris-12m-sm-x135gzaamwd.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46985-tablette-samsung-galaxy-tab-a11-8-7-helio-g99-4-go-64-go-4g-cam-av-5mpx-mpx-cam-ar-8mpx-gris-12m-sm-x135gzaamwd.html"
+  },
+  {
+    "name": "Ordinateur portable HP EliteBook 8 G1i AI (C70XPET)",
+    "price": 24399,
+    "regular_price": 24399,
+    "description": "Ordinateur portable Ordinateur portable HP EliteBook 8 G1i AI (C70XPET). Performances optimales pour tous vos besoins.",
+    "reference": "REF46984",
+    "images": [
+      "https://www.iris.ma/204858-home_default/ordinateur-portable-hp-elitebook-8-g1i-ai-c70xpet.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46984-ordinateur-portable-hp-elitebook-8-g1i-ai-c70xpet.html"
+  },
+  {
+    "name": "Pertinence    ",
+    "price": 0,
+    "regular_price": 0,
+    "description": "Ordinateur portable Pertinence    . Performances optimales pour tous vos besoins.",
+    "reference": "REF44",
+    "images": [],
+    "availability": 1,
+    "url": "https://www.iris.ma/44-ordinateur-portable?srsltid=AfmBOoqbQNHfmC_VrVgrIW6SrFx9FMSV1adC7aX3J7Nnz_6SoMuFfMyt&order=product.position.asc"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad 1 15AMN7 (82VG00N7FE)",
+    "price": 6099,
+    "regular_price": 8450,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad 1 15AMN7 (82VG00N7FE). Performances optimales pour tous vos besoins.",
+    "reference": "REF24971",
+    "images": [
+      "https://www.iris.ma/118941-listing/ordinateur-portable-lenovo-ideapad-1-15amn7-82vg00n7fe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24971-ordinateur-portable-lenovo-ideapad-1-15amn7-82vg00n7fe.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad Slim 3 15ABR8 (82XM00WGFE)",
+    "price": 6899,
+    "regular_price": 9936,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad Slim 3 15ABR8 (82XM00WGFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF37192",
+    "images": [
+      "https://www.iris.ma/166584-listing/ordinateur-portable-lenovo-ideapad-slim-3-15abr8-82xm00wgfe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/37192-ordinateur-portable-lenovo-ideapad-slim-3-15abr8-82xm00wgfe.html"
+  },
+  {
+    "name": "Ordinateur portable HP 14-ep0002nk (845A4EA)",
+    "price": 7999,
+    "regular_price": 10190,
+    "description": "Ordinateur portable Ordinateur portable HP 14-ep0002nk (845A4EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF15637",
+    "images": [
+      "https://www.iris.ma/68241-listing/ordinateur-portable-hp-14-ep0002nk-845a4ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15637-ordinateur-portable-hp-14-ep0002nk-845a4ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP 15-fd0042nk (9D6W0EA)",
+    "price": 7499,
+    "regular_price": 9620,
+    "description": "Ordinateur portable Ordinateur portable HP 15-fd0042nk (9D6W0EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF23260",
+    "images": [
+      "https://www.iris.ma/110621-listing/ordinateur-portable-hp-15-fd0042nk-9d6w0ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/23260-ordinateur-portable-hp-15-fd0042nk-9d6w0ea.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad 1 15AMN7 (82VG00QEFE)",
+    "price": 4779,
+    "regular_price": 6816,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad 1 15AMN7 (82VG00QEFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF46278",
+    "images": [
+      "https://www.iris.ma/202774-listing/ordinateur-portable-lenovo-ideapad-1-15amn7-82vg00qefe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46278-ordinateur-portable-lenovo-ideapad-1-15amn7-82vg00qefe.html"
+  },
+  {
+    "name": "Ordinateur portable HP 15-fd0019nk (886K4EA)",
+    "price": 9899,
+    "regular_price": 12110,
+    "description": "Ordinateur portable Ordinateur portable HP 15-fd0019nk (886K4EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF15652",
+    "images": [
+      "https://www.iris.ma/67348-listing/ordinateur-portable-hp-15-fd0019nk-886k4ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15652-ordinateur-portable-hp-15-fd0019nk-886k4ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP ProBook 460 G11 (A38FQET)",
+    "price": 13999,
+    "regular_price": 15719,
+    "description": "Ordinateur portable Ordinateur portable HP ProBook 460 G11 (A38FQET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24187",
+    "images": [
+      "https://www.iris.ma/114899-listing/ordinateur-portable-hp-probook-460-g11-a38fqet.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24187-ordinateur-portable-hp-probook-460-g11-a38fqet.html"
+  },
+  {
+    "name": "Ordinateur portable Dell Latitude 7450 (DL-LAT7450-U7-W)",
+    "price": 20399,
+    "regular_price": 22056,
+    "description": "Ordinateur portable Ordinateur portable Dell Latitude 7450 (DL-LAT7450-U7-W). Performances optimales pour tous vos besoins.",
+    "reference": "REF24562",
+    "images": [
+      "https://www.iris.ma/116654-listing/ordinateur-portable-dell-latitude-7450-dl-lat7450-u7-w.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24562-ordinateur-portable-dell-latitude-7450-dl-lat7450-u7-w.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad Slim 5 14IMH9 (83DA008WFE)",
+    "price": 11999,
+    "regular_price": 15144,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad Slim 5 14IMH9 (83DA008WFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF24973",
+    "images": [
+      "https://www.iris.ma/118960-listing/ordinateur-portable-lenovo-ideapad-slim-5-14imh9-83da008wfe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24973-ordinateur-portable-lenovo-ideapad-slim-5-14imh9-83da008wfe.html"
+  },
+  {
+    "name": "Ordinateur portable HP EliteBook 840 G11 (A36ZNET)",
+    "price": 24399,
+    "regular_price": 26291,
+    "description": "Ordinateur portable Ordinateur portable HP EliteBook 840 G11 (A36ZNET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24365",
+    "images": [
+      "https://www.iris.ma/115677-listing/ordinateur-portable-hp-elitebook-840-g11-a36znet.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24365-ordinateur-portable-hp-elitebook-840-g11-a36znet.html"
+  },
+  {
+    "name": "Ordinateur portable HP 250 G9 (85A36EA)",
+    "price": 4399,
+    "regular_price": 4919,
+    "description": "Ordinateur portable Ordinateur portable HP 250 G9 (85A36EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF23350",
+    "images": [
+      "https://www.iris.ma/111335-listing/ordinateur-portable-hp-250-g9-85a36ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/23350-ordinateur-portable-hp-250-g9-85a36ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP 250 G10 (9B9F5EA)",
+    "price": 5799,
+    "regular_price": 7788,
+    "description": "Ordinateur portable Ordinateur portable HP 250 G10 (9B9F5EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF24631",
+    "images": [
+      "https://www.iris.ma/116954-listing/ordinateur-portable-hp-250-g10-9b9f5ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24631-ordinateur-portable-hp-250-g10-9b9f5ea.html"
+  },
+  {
+    "name": "Ordinateur portable Gaming Asus Vivobook V16 (V3607VU-RP145W)",
+    "price": 15499,
+    "regular_price": 17988,
+    "description": "Ordinateur portable Ordinateur portable Gaming Asus Vivobook V16 (V3607VU-RP145W). Performances optimales pour tous vos besoins.",
+    "reference": "REF37200",
+    "images": [
+      "https://www.iris.ma/166689-listing/ordinateur-portable-asus-vivobook-v16-v3607vu-rp145w.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/37200-ordinateur-portable-asus-vivobook-v16-v3607vu-rp145w.html"
+  },
+  {
+    "name": "Ordinateur portable Dell Latitude 5450 (DL-LAT5450-U7-W)",
+    "price": 18299,
+    "regular_price": 18660,
+    "description": "Ordinateur portable Ordinateur portable Dell Latitude 5450 (DL-LAT5450-U7-W). Performances optimales pour tous vos besoins.",
+    "reference": "REF25246",
+    "images": [
+      "https://www.iris.ma/120446-listing/ordinateur-portable-dell-latitude-5550-dl-lat5550-u7-fd.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25246-ordinateur-portable-dell-latitude-5550-dl-lat5550-u7-fd.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo Thinkpad T14s Gen 5 (21LS000MFE)",
+    "price": 21699,
+    "regular_price": 26987,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo Thinkpad T14s Gen 5 (21LS000MFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF23876",
+    "images": [
+      "https://www.iris.ma/113207-listing/ordinateur-portable-lenovo-thinkpad-t14s-gen-5-21ls000mfe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/23876-ordinateur-portable-lenovo-thinkpad-t14s-gen-5-21ls000mfe.html"
+  },
+  {
+    "name": "Ordinateur portable Asus ExpertBook P5 (P5405CSA-NZ0410)",
+    "price": 10799,
+    "regular_price": 13655,
+    "description": "Ordinateur portable Ordinateur portable Asus ExpertBook P5 (P5405CSA-NZ0410). Performances optimales pour tous vos besoins.",
+    "reference": "REF25241",
+    "images": [
+      "https://www.iris.ma/120864-listing/ordinateur-portable-asus-expertbook-p5-p5405csa-nz0410.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25241-ordinateur-portable-asus-expertbook-p5-p5405csa-nz0410.html"
+  },
+  {
+    "name": "Ordinateur portable HP ProBook 460 G11 (A38F6ET)",
+    "price": 12599,
+    "regular_price": 16668,
+    "description": "Ordinateur portable Ordinateur portable HP ProBook 460 G11 (A38F6ET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24503",
+    "images": [
+      "https://www.iris.ma/116266-listing/ordinateur-portable-hp-probook-460-g11-a38f6et.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24503-ordinateur-portable-hp-probook-460-g11-a38f6et.html"
+  },
+  {
+    "name": "Ordinateur portable Dell Latitude 5550 (DL-LAT5550-U7-FD)",
+    "price": 16299,
+    "regular_price": 17292,
+    "description": "Ordinateur portable Ordinateur portable Dell Latitude 5550 (DL-LAT5550-U7-FD). Performances optimales pour tous vos besoins.",
+    "reference": "REF24561",
+    "images": [
+      "https://www.iris.ma/116650-listing/ordinateur-portable-dell-latitude-5550-dl-lat5550-u7-fd.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24561-ordinateur-portable-dell-latitude-5550-dl-lat5550-u7-fd.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo Thinkpad T14s Gen 6 (21R10010FE)",
+    "price": 22399,
+    "regular_price": 27528,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo Thinkpad T14s Gen 6 (21R10010FE). Performances optimales pour tous vos besoins.",
+    "reference": "REF46301",
+    "images": [
+      "https://www.iris.ma/201307-listing/ordinateur-portable-lenovo-thinkpad-t14s-gen-6-21r10010fe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46301-ordinateur-portable-lenovo-thinkpad-t14s-gen-6-21r10010fe.html"
+  },
+  {
+    "name": "Ordinateur portable Asus Zenbook Duo (UX8406CA-PZ043W)",
+    "price": 29499,
+    "regular_price": 33719,
+    "description": "Ordinateur portable Ordinateur portable Asus Zenbook Duo (UX8406CA-PZ043W). Performances optimales pour tous vos besoins.",
+    "reference": "REF25245",
+    "images": [
+      "https://www.iris.ma/120888-listing/ordinateur-portable-asus-zenbook-duo-ux8406ca-pz043w.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25245-ordinateur-portable-asus-zenbook-duo-ux8406ca-pz043w.html"
+  },
+  {
+    "name": "Ordinateur portable Convertible HP Elite x360 830 G11 (A36YSET)",
+    "price": 31199,
+    "regular_price": 34415,
+    "description": "Ordinateur portable Ordinateur portable Convertible HP Elite x360 830 G11 (A36YSET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24580",
+    "images": [
+      "https://www.iris.ma/116711-listing/ordinateur-portable-convertible-hp-elite-x360-830-g11-a36yset.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24580-ordinateur-portable-convertible-hp-elite-x360-830-g11-a36yset.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo NoteBook V15 G4 IRU (83A100TBFE)",
+    "price": 5979,
+    "regular_price": 8628,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo NoteBook V15 G4 IRU (83A100TBFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF28135",
+    "images": [
+      "https://www.iris.ma/147573-listing/ordinateur-portable-lenovo-notebook-v15-g4-iru-83a100tbfe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/28135-ordinateur-portable-lenovo-notebook-v15-g4-iru-83a100tbfe.html"
+  },
+  {
+    "name": "Nouveaux produits",
+    "price": 850,
+    "regular_price": 850,
+    "description": "Ordinateur portable Nouveaux produits. Performances optimales pour tous vos besoins.",
+    "reference": "REF46792",
+    "images": [
+      "https://www.iris.ma/204103-small_default/realme-watch-5.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46792-realme-watch-5.html"
+  },
+  {
+    "name": "vivo V60 Lite 4G",
+    "price": 0,
+    "regular_price": 0,
+    "description": "Ordinateur portable vivo V60 Lite 4G. Performances optimales pour tous vos besoins.",
+    "reference": "REF46774",
+    "images": [
+      "https://www.iris.ma/204061-small_default/vivo-v60-lite-4g.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46774-vivo-v60-lite-4g.html"
+  },
+  {
+    "name": "Téléphone IP filaire 4 Comptes...",
+    "price": 1040.46,
+    "regular_price": 1040.46,
+    "description": "Ordinateur portable Téléphone IP filaire 4 Comptes.... Performances optimales pour tous vos besoins.",
+    "reference": "REF47014",
+    "images": [
+      "https://www.iris.ma/205154-small_default/telephone-ip-filaire-4-comptes-sip-8-lignes-grandstream-gxp2135.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/47014-telephone-ip-filaire-4-comptes-sip-8-lignes-grandstream-gxp2135.html"
+  },
+  {
+    "name": "Ordinateur portable Asus Vivobook 15 X1504VA-NJ446W",
+    "price": 7599,
+    "regular_price": 9228,
+    "description": "Ordinateur portable Ordinateur portable Asus Vivobook 15 X1504VA-NJ446W. Performances optimales pour tous vos besoins.",
+    "reference": "REF22240",
+    "images": [
+      "https://www.iris.ma/104632-listing/ordinateur-portable-asus-vivobook-x1504va-90nb10j2-m00n90.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/22240-ordinateur-portable-asus-vivobook-x1504va-90nb10j2-m00n90.html"
+  },
+  {
+    "name": "Ordinateur portable Convertible HP Pavilion x360 2-in-1 14-ek1003nk (845L5EA)",
+    "price": 7890,
+    "regular_price": 9948,
+    "description": "Ordinateur portable Ordinateur portable Convertible HP Pavilion x360 2-in-1 14-ek1003nk (845L5EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF15941",
+    "images": [
+      "https://www.iris.ma/120650-listing/ordinateur-portable-hp-pavilion-x360-845l5ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15941-ordinateur-portable-hp-pavilion-x360-845l5ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP Pavilion 15-eg3004nk (845M2EA)",
+    "price": 8899,
+    "regular_price": 10979,
+    "description": "Ordinateur portable Ordinateur portable HP Pavilion 15-eg3004nk (845M2EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF15946",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15946-ordinateur-portable-hp-pavilion-15-eg3004nk-845m2ea.html"
+  },
+  {
+    "name": "Ordinateur portable Dell Latitude 3550 (DL-LAT3550-I7-FD)",
+    "price": 11099,
+    "regular_price": 13596,
+    "description": "Ordinateur portable Ordinateur portable Dell Latitude 3550 (DL-LAT3550-I7-FD). Performances optimales pour tous vos besoins.",
+    "reference": "REF40172",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/40172-ordinateur-portable-dell-latitude-3550-dl-lat3550-i7-fd.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad Slim 5 14IRH10 (83HR008JFE)",
+    "price": 11199,
+    "regular_price": 13308,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad Slim 5 14IRH10 (83HR008JFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF43802",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/43802-lenovo-ideapad-slim-5-14irh10.html"
+  },
+  {
+    "name": "Ordinateur portable HP Pavilion 16-af0003nk (AY2U1EA)",
+    "price": 11599,
+    "regular_price": 14279,
+    "description": "Ordinateur portable Ordinateur portable HP Pavilion 16-af0003nk (AY2U1EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF24962",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24962-ordinateur-portable-hp-pavilion-16-af0003nk-ay2u1ea.html"
+  },
+  {
+    "name": "Ordinateur portable Asus Vivobook S 14 OLED S5406MA-QD024W",
+    "price": 11999,
+    "regular_price": 14820,
+    "description": "Ordinateur portable Ordinateur portable Asus Vivobook S 14 OLED S5406MA-QD024W. Performances optimales pour tous vos besoins.",
+    "reference": "REF24099",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24099-ordinateur-portable-asus-vivobook-s-14-oled-s5406ma-qd024w.html"
+  },
+  {
+    "name": "Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0005nk (BF7T1EA)",
+    "price": 13399,
+    "regular_price": 14385.6,
+    "description": "Ordinateur portable Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0005nk (BF7T1EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46645",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46645-ordinateur-portable-convertible-2-en-1-hp-omnibook-5-flip-14-fp0005nk-bf7t1ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP EliteBook 860 G11 (A36ZYET)",
+    "price": 18899,
+    "regular_price": 25840,
+    "description": "Ordinateur portable Ordinateur portable HP EliteBook 860 G11 (A36ZYET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24104",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24104-ordinateur-portable-hp-elitebook-860-g11-a36zyet.html"
+  },
+  {
+    "name": "Ordinateur portable Asus Zenbook S 14 (UX5406SA-PZ260W)",
+    "price": 23599,
+    "regular_price": 27468,
+    "description": "Ordinateur portable Ordinateur portable Asus Zenbook S 14 (UX5406SA-PZ260W). Performances optimales pour tous vos besoins.",
+    "reference": "REF37198",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/37198-ordinateur-portable-asus-zenbook-s-14-ux5406sa-pz260w.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo ThinkPad X9-15 Gen 1 (21Q60023FE)",
+    "price": 27199,
+    "regular_price": 31272,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo ThinkPad X9-15 Gen 1 (21Q60023FE). Performances optimales pour tous vos besoins.",
+    "reference": "REF25456",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25456-ordinateur-portable-lenovo-thinkpad-x9-15-gen-1-21q60023fe.html"
+  },
+  {
+    "name": "Ordinateur portable Asus ProArt P16 (H7606WP-RJ132W)",
+    "price": 35999,
+    "regular_price": 53652.96,
+    "description": "Ordinateur portable Ordinateur portable Asus ProArt P16 (H7606WP-RJ132W). Performances optimales pour tous vos besoins.",
+    "reference": "REF46436",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46436-ordinateur-portable-asus-proart-p16-h7606wp-rj132w.html"
+  },
+  {
+    "name": "Ordinateur portable Asus ExpertBook P1 (P1503CVA-NJ0991)",
+    "price": 5999,
+    "regular_price": 7860,
+    "description": "Ordinateur portable Ordinateur portable Asus ExpertBook P1 (P1503CVA-NJ0991). Performances optimales pour tous vos besoins.",
+    "reference": "REF25239",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25239-ordinateur-portable-asus-expertbook-p1-p1503cva-nj0991.html"
+  },
+  {
+    "name": "Ordinateur portable Asus ExpertBook B1 (B1502CVA-NJ2298)",
+    "price": 6899,
+    "regular_price": 7980,
+    "description": "Ordinateur portable Ordinateur portable Asus ExpertBook B1 (B1502CVA-NJ2298). Performances optimales pour tous vos besoins.",
+    "reference": "REF24497",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24497-ordinateur-portable-asus-expertbook-b1-b1502cva-nj2298.html"
+  },
+  {
+    "name": "Ordinateur portable Dell Vostro 3530 (DL-VOSTRO3530-I7-UBU)",
+    "price": 6999,
+    "regular_price": 8652,
+    "description": "Ordinateur portable Ordinateur portable Dell Vostro 3530 (DL-VOSTRO3530-I7-UBU). Performances optimales pour tous vos besoins.",
+    "reference": "REF24385",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24385-ordinateur-portable-dell-vostro-3530-dl-vostro3530-i7-ubu.html"
+  },
+  {
+    "name": "Ordinateur portable Asus Vivobook 15 (X1504VA-NJ1950W)",
+    "price": 6999,
+    "regular_price": 8279,
+    "description": "Ordinateur portable Ordinateur portable Asus Vivobook 15 (X1504VA-NJ1950W). Performances optimales pour tous vos besoins.",
+    "reference": "REF25240",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25240-ordinateur-portable-asus-vivobook-15-x1504va-nj1950w.html"
+  },
+  {
+    "name": "Ordinateur portable HP 15-fc0053nk (A76C2EA)",
+    "price": 7599,
+    "regular_price": 10308,
+    "description": "Ordinateur portable Ordinateur portable HP 15-fc0053nk (A76C2EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF23903",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/23903-ordinateur-portable-hp-15-fc0053nk-a76c2ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP 15-fd0378nk (BU8J5EA)",
+    "price": 8299,
+    "regular_price": 8807,
+    "description": "Ordinateur portable Ordinateur portable HP 15-fd0378nk (BU8J5EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46307",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46307-ordinateur-portable-hp-15-fd0378nk-bu8j5ea.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad Slim 5 16IRH10 (83HS009TFE)",
+    "price": 10399,
+    "regular_price": 10641.6,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad Slim 5 16IRH10 (83HS009TFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF46626",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46626-ordinateur-portable-lenovo-ideapad-slim-5-16irh10-83hs009tfe.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo ThinkPad E14 Gen 7 (21SX0027FE)",
+    "price": 11199,
+    "regular_price": 13487,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo ThinkPad E14 Gen 7 (21SX0027FE). Performances optimales pour tous vos besoins.",
+    "reference": "REF46333",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46333-ordinateur-portable-lenovo-thinkpad-e14-gen-7-21sx0027fe.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo ThinkBook 14 G8 IAL (21SJ000QTP)",
+    "price": 11199,
+    "regular_price": 13799,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo ThinkBook 14 G8 IAL (21SJ000QTP). Performances optimales pour tous vos besoins.",
+    "reference": "REF46306",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46306-ordinateur-portable-lenovo-thinkbook-14-g8-ial-21sj000qtp.html"
+  },
+  {
+    "name": "Ordinateur Portable HP 15-fd0482nk (C24U0EA)",
+    "price": 11499,
+    "regular_price": 13899,
+    "description": "Ordinateur portable Ordinateur Portable HP 15-fd0482nk (C24U0EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46336",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46336-ordinateur-portable-hp-15-fd0482nk-c24u0ea.html"
+  },
+  {
+    "name": "Ordinateur portable Asus Vivobook S15 (S5507QA-MA007W)",
+    "price": 11699,
+    "regular_price": 13020,
+    "description": "Ordinateur portable Ordinateur portable Asus Vivobook S15 (S5507QA-MA007W). Performances optimales pour tous vos besoins.",
+    "reference": "REF46390",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46390-ordinateur-portable-asus-vivobook-s15-s5507qa-ma007w.html"
+  },
+  {
+    "name": "Ordinateur Portable Convertible 2-en-1  HP OmniBook 5 Flip 14-fp0010nk (BU7H8EA)",
+    "price": 11899,
+    "regular_price": 13895,
+    "description": "Ordinateur portable Ordinateur Portable Convertible 2-en-1  HP OmniBook 5 Flip 14-fp0010nk (BU7H8EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46308",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46308-ordinateur-portable-convertible-2-en-1-hp-omnibook-5-flip-14-fp0010nk-bu7h8ea.html"
+  },
+  {
+    "name": "Ordinateur portable Convertible HP Pavilion X360 2-in-1 14-ek1006nk (886J0EA)",
+    "price": 12499,
+    "regular_price": 15799,
+    "description": "Ordinateur portable Ordinateur portable Convertible HP Pavilion X360 2-in-1 14-ek1006nk (886J0EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF15645",
+    "images": [
+      "https://www.iris.ma/94942-listing/ordinateur-portable-hp-pavilion-x360-2-in-1-14-ek1006nk-886j0ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15645-ordinateur-portable-hp-pavilion-x360-2-in-1-14-ek1006nk-886j0ea.html"
+  },
+  {
+    "name": "Ordinateur portable Convertible HP Pavilion x360 2-en-1 14-ek1025nk (B63KVEA)",
+    "price": 13099,
+    "regular_price": 13599,
+    "description": "Ordinateur portable Ordinateur portable Convertible HP Pavilion x360 2-en-1 14-ek1025nk (B63KVEA). Performances optimales pour tous vos besoins.",
+    "reference": "REF25128",
+    "images": [
+      "https://www.iris.ma/119807-listing/ordinateur-portable-hp-pavilion-x360-2-in-1-14-ek1025nk-b63kvea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25128-ordinateur-portable-hp-pavilion-x360-2-in-1-14-ek1025nk-b63kvea.html"
+  },
+  {
+    "name": "Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0013nk (C24TQEA)",
+    "price": 13299,
+    "regular_price": 16699,
+    "description": "Ordinateur portable Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0013nk (C24TQEA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46337",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46337-ordinateur-portable-convertible-2-en-1-hp-omnibook-5-flip-14-fp0013nk-c24tqea.html"
+  },
+  {
+    "name": "Ordinateur portable Gaming Asus Vivobook V16 (V3607VJ-RP110W)",
+    "price": 14099,
+    "regular_price": 16068,
+    "description": "Ordinateur portable Ordinateur portable Gaming Asus Vivobook V16 (V3607VJ-RP110W). Performances optimales pour tous vos besoins.",
+    "reference": "REF37202",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/37202-ordinateur-portable-asus-vivobook-v16-v3607vj-rp110w.html"
+  },
+  {
+    "name": "Ordinateur portable HP EliteBook 660 G11 (A38G0ET)",
+    "price": 14299,
+    "regular_price": 17868,
+    "description": "Ordinateur portable Ordinateur portable HP EliteBook 660 G11 (A38G0ET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24176",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24176-ordinateur-portable-hp-elitebook-660-g11-a38g0et.html"
+  },
+  {
+    "name": "Ordinateur portable Gaming Asus TUF F16 (TUF608JHR-RV041W)",
+    "price": 17399,
+    "regular_price": 22919,
+    "description": "Ordinateur portable Ordinateur portable Gaming Asus TUF F16 (TUF608JHR-RV041W). Performances optimales pour tous vos besoins.",
+    "reference": "REF46405",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46405-ordinateur-portable-gaming-asus-tuf-f16-tuf608jhr-rv041w.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo ThinkPad L14 Gen 6 (21S60013FE)",
+    "price": 17599,
+    "regular_price": 20556,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo ThinkPad L14 Gen 6 (21S60013FE). Performances optimales pour tous vos besoins.",
+    "reference": "REF45495",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/45495-lenovo-thinkpad-l14-gen-6-intel.html"
+  },
+  {
+    "name": "Ordinateur Portable Dell Pro 14 Plus (DELLPRO14PLUS)",
+    "price": 17999,
+    "regular_price": 19560,
+    "description": "Ordinateur portable Ordinateur Portable Dell Pro 14 Plus (DELLPRO14PLUS). Performances optimales pour tous vos besoins.",
+    "reference": "REF46397",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46397-ordinateur-portable-convertible-2-en-1-dell-pro-14-plus-dellpro14plus.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo Thinkpad T14 Gen 6 (21QC001BFE)",
+    "price": 18599,
+    "regular_price": 23400,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo Thinkpad T14 Gen 6 (21QC001BFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF46300",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46300-ordinateur-portable-lenovo-thinkpad-t14-gen-6-21qc001bfe.html"
+  },
+  {
+    "name": "Station de travail mobile HP ZBook Power G11 (86B16EA)",
+    "price": 23399,
+    "regular_price": 26524,
+    "description": "Ordinateur portable Station de travail mobile HP ZBook Power G11 (86B16EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF23891",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/23891-station-de-travail-mobile-hp-zbook-power-g11-86b16ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP EliteBook 1040 G11 (A36Z6ET)",
+    "price": 25499,
+    "regular_price": 31127,
+    "description": "Ordinateur portable Ordinateur portable HP EliteBook 1040 G11 (A36Z6ET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24366",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24366-ordinateur-portable-hp-elitebook-1040-g11-a36z6et.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo ThinkPad X9-14 Gen 1 (21QA002KFE)",
+    "price": 25899,
+    "regular_price": 38508,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo ThinkPad X9-14 Gen 1 (21QA002KFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF25455",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25455-ordinateur-portable-lenovo-thinkpad-x9-14-gen-1-old-u7-32gb-1tb-ssd-w11p-21qa002kfe.html"
+  },
+  {
+    "name": "Ordinateur Portable Convertible 2-en-1 HP OmniBook Ultra Flip 14-fh0003nk (BH8B1EA)",
+    "price": 26799,
+    "regular_price": 33099,
+    "description": "Ordinateur portable Ordinateur Portable Convertible 2-en-1 HP OmniBook Ultra Flip 14-fh0003nk (BH8B1EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46321",
+    "images": [
+      "https://www.iris.ma/201450-listing/ordinateur-portable-convertible-2-en-1-hp-omnibook-ultra-flip-14-fh0003nk-bh8b1ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46321-ordinateur-portable-convertible-2-en-1-hp-omnibook-ultra-flip-14-fh0003nk-bh8b1ea.html"
+  },
+  {
+    "name": "Ordinateur portable Convertible HP Elite x360 2-en-1 1040 G11 (A36YJET)",
+    "price": 27999,
+    "regular_price": 38099,
+    "description": "Ordinateur portable Ordinateur portable Convertible HP Elite x360 2-en-1 1040 G11 (A36YJET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24694",
+    "images": [
+      "https://www.iris.ma/117238-listing/ordinateur-portable-2-en-1-hp-elite-x360-1040-g11-a36yjet.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24694-ordinateur-portable-2-en-1-hp-elite-x360-1040-g11-a36yjet.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo ThinkPad X9-15 Gen 1 (21Q6001FFE)",
+    "price": 28199,
+    "regular_price": 43620,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo ThinkPad X9-15 Gen 1 (21Q6001FFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF36551",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/36551-ordinateur-portable-lenovothinkpad-x9-15-gen-1-21q6001ffe.html"
+  },
+  {
+    "name": "Ordinateur portable Dell XPS 14 9440 (DL-XPS9440 TOUCH)",
+    "price": 32399,
+    "regular_price": 33105.6,
+    "description": "Ordinateur portable Ordinateur portable Dell XPS 14 9440 (DL-XPS9440 TOUCH). Performances optimales pour tous vos besoins.",
+    "reference": "REF46523",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46523-ordinateur-portable-dell-xps-14-9440-dl-xps9440-touch.html"
+  },
+  {
+    "name": "Ordinateur portable Asus ProArt P16 (H7606WP-RJ131W)",
+    "price": 32999,
+    "regular_price": 49764.96,
+    "description": "Ordinateur portable Ordinateur portable Asus ProArt P16 (H7606WP-RJ131W). Performances optimales pour tous vos besoins.",
+    "reference": "REF46435",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46435-ordinateur-portable-asus-proart-p16-h7606wp-rj131w.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo ThinkPad X1 Carbon Gen 12 (21KC001SFE)",
+    "price": 33799,
+    "regular_price": 39611,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo ThinkPad X1 Carbon Gen 12 (21KC001SFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF25412",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25412-ordinateur-portable-lenovo-thinkpad-x1-carbon-gen-12-21kc001sfe.html"
+  },
+  {
+    "name": "Ordinateur portable Dell vostro 3530 (VOSTRO3530-I3-8-UBU)",
+    "price": 4369,
+    "regular_price": 5664,
+    "description": "Ordinateur portable Ordinateur portable Dell vostro 3530 (VOSTRO3530-I3-8-UBU). Performances optimales pour tous vos besoins.",
+    "reference": "REF45490",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/45490-ordinateur-portable-dell-vostro-3530-vostro3530-i3-8-ubu.html"
+  },
+  {
+    "name": "Ordinateur portable Asus Vivobook 15 (X1504VA-BQ2895W)",
+    "price": 5139,
+    "regular_price": 5529.6,
+    "description": "Ordinateur portable Ordinateur portable Asus Vivobook 15 (X1504VA-BQ2895W). Performances optimales pour tous vos besoins.",
+    "reference": "REF46958",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46958-ordinateur-portable-asus-vivobook-15-x1504va-bq2895w.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer aspire Go 15 (NX.J46EF.00J)",
+    "price": 5299,
+    "regular_price": 5961.6,
+    "description": "Ordinateur portable Ordinateur Portable Acer aspire Go 15 (NX.J46EF.00J). Performances optimales pour tous vos besoins.",
+    "reference": "REF46936",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46936-ordinateur-portable-acer-aspire-go-15-nxj46ef00j.html"
+  },
+  {
+    "name": "Ordinateur portable HP 15-fc0003nk (845B6EA)",
+    "price": 6099,
+    "regular_price": 8508,
+    "description": "Ordinateur portable Ordinateur portable HP 15-fc0003nk (845B6EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF24672",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24672-ordinateur-portable-hp-15-fc0003nk-amd-r5-7520u-15-6fhd-8-go-512-go-ssd-w11h-845b6ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP 15-fd0435nk (C01J6EA)",
+    "price": 6299,
+    "regular_price": 6431.04,
+    "description": "Ordinateur portable Ordinateur portable HP 15-fd0435nk (C01J6EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46663",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46663-ordinateur-portable-hp-15-fd0435nk-c01j6ea.html"
+  },
+  {
+    "name": "Ordinateur portable Dell Vostro 3530 (DL-VOSTRO3530-I5-UBU)",
+    "price": 6299,
+    "regular_price": 7104,
+    "description": "Ordinateur portable Ordinateur portable Dell Vostro 3530 (DL-VOSTRO3530-I5-UBU). Performances optimales pour tous vos besoins.",
+    "reference": "REF22241",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/22241-ordinateur-portable-dell-vostro-3530-dl-vostro3530-i5-ubu.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer Extensa 15 (NX.EJBEF.005)",
+    "price": 6299,
+    "regular_price": 6854.4,
+    "description": "Ordinateur portable Ordinateur Portable Acer Extensa 15 (NX.EJBEF.005). Performances optimales pour tous vos besoins.",
+    "reference": "REF46939",
+    "images": [
+      "https://www.iris.ma/204525-listing/ordinateur-portable-acer-extensa-15-nxejbef005.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46939-ordinateur-portable-acer-extensa-15-nxejbef005.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad Slim 3 15IRH8 (83EM0074FE)",
+    "price": 6299,
+    "regular_price": 9012,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad Slim 3 15IRH8 (83EM0074FE). Performances optimales pour tous vos besoins.",
+    "reference": "REF24094",
+    "images": [
+      "https://www.iris.ma/114296-listing/ordinateur-portable-lenovo-ideapad-slim-3-15irh8-83em0074fe.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24094-ordinateur-portable-lenovo-ideapad-slim-3-15irh8-83em0074fe.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer aspire Go 15 (NX.J4GEF.009)",
+    "price": 6299,
+    "regular_price": 6796.8,
+    "description": "Ordinateur portable Ordinateur Portable Acer aspire Go 15 (NX.J4GEF.009). Performances optimales pour tous vos besoins.",
+    "reference": "REF46940",
+    "images": [
+      "https://www.iris.ma/204785-listing/ordinateur-portable-acer-aspire-go-15-nxj4gef009.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46940-ordinateur-portable-acer-aspire-go-15-nxj4gef009.html"
+  },
+  {
+    "name": "Ordinateur portable HP 15-fc0075nk (BK2F2EA)",
+    "price": 6395,
+    "regular_price": 7883,
+    "description": "Ordinateur portable Ordinateur portable HP 15-fc0075nk (BK2F2EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF32059",
+    "images": [
+      "https://www.iris.ma/147607-listing/ordinateur-portable-hp-15-fc0075nk-bk2f2ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/32059-ordinateur-portable-hp-15-fc0075nk-bk2f2ea.html"
+  },
+  {
+    "name": "Ordinateur portable Asus ExpertBook P1 (P1503CVA-S71473)",
+    "price": 6479,
+    "regular_price": 7295,
+    "description": "Ordinateur portable Ordinateur portable Asus ExpertBook P1 (P1503CVA-S71473). Performances optimales pour tous vos besoins.",
+    "reference": "REF46411",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46411-ordinateur-portable-asus-expertbook-p1-p1503cva-s71473.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad Slim 3 15AMN8 (82XQ00NPFE)",
+    "price": 6599,
+    "regular_price": 6753.6,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad Slim 3 15AMN8 (82XQ00NPFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF46624",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46624-ordinateur-portable-lenovo-ideapad-slim-3-15amn8-82xq00npfe.html"
+  },
+  {
+    "name": "Ordinateur portable HP 15-fd0315nk (B63KXEA)",
+    "price": 6599,
+    "regular_price": 7175,
+    "description": "Ordinateur portable Ordinateur portable HP 15-fd0315nk (B63KXEA). Performances optimales pour tous vos besoins.",
+    "reference": "REF25127",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/25127-ordinateur-portable-hp-15-fd0315nk-i3-1315u-8gb-256gb-w11-1y-slv-b63kxea.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer aspire Go 15 (NX.J4GEF.00A)",
+    "price": 6769,
+    "regular_price": 7156.8,
+    "description": "Ordinateur portable Ordinateur Portable Acer aspire Go 15 (NX.J4GEF.00A). Performances optimales pour tous vos besoins.",
+    "reference": "REF46941",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46941-ordinateur-portable-acer-aspire-go-15-nxj4gef00a.html"
+  },
+  {
+    "name": "Ordinateur portable Asus Vivobook 15 (X1502VA-BQ525W)",
+    "price": 7199,
+    "regular_price": 7372.8,
+    "description": "Ordinateur portable Ordinateur portable Asus Vivobook 15 (X1502VA-BQ525W). Performances optimales pour tous vos besoins.",
+    "reference": "REF46924",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46924-ordinateur-portable-asus-vivobook-15-x1502va-bq525w.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer aspire Go 15 (NX.J4GEF.00B)",
+    "price": 7419,
+    "regular_price": 8424,
+    "description": "Ordinateur portable Ordinateur Portable Acer aspire Go 15 (NX.J4GEF.00B). Performances optimales pour tous vos besoins.",
+    "reference": "REF46946",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46946-ordinateur-portable-acer-aspire-go-15-nxj4gef00b.html"
+  },
+  {
+    "name": "Ordinateur portable Asus VivoBook 14 R465",
+    "price": 7569,
+    "regular_price": 13536,
+    "description": "Ordinateur portable Ordinateur portable Asus VivoBook 14 R465. Performances optimales pour tous vos besoins.",
+    "reference": "REF13466",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/13466-ordinateur-portable-asus-vivobook-14-r465ea-bv785t-90nb0tt2-m10730.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer aspire Go 15 (NX.J4GEF.00C)",
+    "price": 7699,
+    "regular_price": 8798.4,
+    "description": "Ordinateur portable Ordinateur Portable Acer aspire Go 15 (NX.J4GEF.00C). Performances optimales pour tous vos besoins.",
+    "reference": "REF46948",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46948-ordinateur-portable-acer-aspire-go-15-nxj4gef00c.html"
+  },
+  {
+    "name": "Ordinateur portable HP 15-fc0015nk (886J5EA)",
+    "price": 7899,
+    "regular_price": 10871,
+    "description": "Ordinateur portable Ordinateur portable HP 15-fc0015nk (886J5EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF15640",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15640-ordinateur-portable-hp-15-fc0015nk-886j5ea.html"
+  },
+  {
+    "name": "Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0002nk (BU7U4EA)",
+    "price": 7999,
+    "regular_price": 8205.12,
+    "description": "Ordinateur portable Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0002nk (BU7U4EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46664",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46664-ordinateur-portable-convertible-2-en-1-hp-omnibook-5-flip-14-fp0002nk-bu7u4ea.html"
+  },
+  {
+    "name": "Ordinateur portable Asus X415E (90NB0TU2-M007F0)",
+    "price": 8299,
+    "regular_price": 15420,
+    "description": "Ordinateur portable Ordinateur portable Asus X415E (90NB0TU2-M007F0). Performances optimales pour tous vos besoins.",
+    "reference": "REF15194",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15194-ordinateur-portable-asus-x415e-90nb0tu2-m007f0.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad Slim 3 15IRH10 (83K100E7FE)",
+    "price": 8299,
+    "regular_price": 8913.6,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad Slim 3 15IRH10 (83K100E7FE). Performances optimales pour tous vos besoins.",
+    "reference": "REF46489",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46489-ordinateur-portable-lenovo-ideapad-slim-3-15irh10-83k100e7fe.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer TravelMate P2 15 (NX.BLSEF.006)",
+    "price": 8299,
+    "regular_price": 9187.2,
+    "description": "Ordinateur portable Ordinateur Portable Acer TravelMate P2 15 (NX.BLSEF.006). Performances optimales pour tous vos besoins.",
+    "reference": "REF46949",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46949-ordinateur-portable-acer-travelmate-p2-15-nxblsef006.html"
+  },
+  {
+    "name": "Ordinateur portable Asus VivoBook R565",
+    "price": 8399,
+    "regular_price": 12336,
+    "description": "Ordinateur portable Ordinateur portable Asus VivoBook R565. Performances optimales pour tous vos besoins.",
+    "reference": "REF13460",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/13460-ordinateur-portable-asus-vivobook-r565ep-br311t-90nb0tz1-m04410.html"
+  },
+  {
+    "name": "Ordinateur portable Gaming Lenovo LOQ 15IAX9E (83LK006SFE)",
+    "price": 8499,
+    "regular_price": 10920,
+    "description": "Ordinateur portable Ordinateur portable Gaming Lenovo LOQ 15IAX9E (83LK006SFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF39246",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/39246-lenovo-loq-15iax9e.html"
+  },
+  {
+    "name": "Ordinateur Portable HP 15-fc0076nk (BK2F3EA)",
+    "price": 8599,
+    "regular_price": 10787,
+    "description": "Ordinateur portable Ordinateur Portable HP 15-fc0076nk (BK2F3EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46439",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46439-ordinateur-portable-hp-15-fc0076nk-bk2f3ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP Pavilion 16-af0006nk (AY2U2EA)",
+    "price": 8890,
+    "regular_price": 11123,
+    "description": "Ordinateur portable Ordinateur portable HP Pavilion 16-af0006nk (AY2U2EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF24960",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24960-ordinateur-portable-hp-pavilion-16-af0006nk-ay2u2ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP Pavilion X360 Convertible 15-er1003nk (7J0J6EA)",
+    "price": 9099,
+    "regular_price": 11868,
+    "description": "Ordinateur portable Ordinateur portable HP Pavilion X360 Convertible 15-er1003nk (7J0J6EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF15647",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15647-ordinateur-portable-hp-pavilion-x360-convertible-15-er1003nk-7j0j6ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP Pavilion 15-eh3000nk (845M4EA)",
+    "price": 9299,
+    "regular_price": 10919,
+    "description": "Ordinateur portable Ordinateur portable HP Pavilion 15-eh3000nk (845M4EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF20898",
+    "images": [
+      "https://www.iris.ma/95241-listing/ordinateur-portable-hp-pavilion-15-eh3000nk-845m4ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/20898-ordinateur-portable-hp-pavilion-15-eh3000nk-845m4ea.html"
+  },
+  {
+    "name": "Ordinateur portable HP ProBook 440 G11 (969J1ET)",
+    "price": 9399,
+    "regular_price": 12588,
+    "description": "Ordinateur portable Ordinateur portable HP ProBook 440 G11 (969J1ET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24361",
+    "images": [
+      "https://www.iris.ma/115650-listing/ordinateur-portable-hp-probook-440-g11-969j1et.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24361-ordinateur-portable-hp-probook-440-g11-969j1et.html"
+  },
+  {
+    "name": "Ordinateur portable Asus VivoBook 14 S413EP",
+    "price": 9399,
+    "regular_price": 13728,
+    "description": "Ordinateur portable Ordinateur portable Asus VivoBook 14 S413EP. Performances optimales pour tous vos besoins.",
+    "reference": "REF13468",
+    "images": [
+      "https://www.iris.ma/56554-listing/ordinateur-portable-asus-vivobook-14-s413ep-90nb0s3f-m04270.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/13468-ordinateur-portable-asus-vivobook-14-s413ep-90nb0s3f-m04270.html"
+  },
+  {
+    "name": "Ordinateur portable Asus Vivobook 15 X1504VA-NJ513W",
+    "price": 9499,
+    "regular_price": 11508,
+    "description": "Ordinateur portable Ordinateur portable Asus Vivobook 15 X1504VA-NJ513W. Performances optimales pour tous vos besoins.",
+    "reference": "REF24981",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24981-ordinateur-portable-asus-vivobook-15-x1504va-nj513w.html"
+  },
+  {
+    "name": "Ordinateur Portable Dell Pro 14 PC14250 (DP14-C5-FD)",
+    "price": 9599,
+    "regular_price": 10353.6,
+    "description": "Ordinateur portable Ordinateur Portable Dell Pro 14 PC14250 (DP14-C5-FD). Performances optimales pour tous vos besoins.",
+    "reference": "REF46644",
+    "images": [
+      "https://www.iris.ma/203294-listing/ordinateur-portable-dell-pro-14-pc14250-dp14-c5-fd.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46644-ordinateur-portable-dell-pro-14-pc14250-dp14-c5-fd.html"
+  },
+  {
+    "name": "Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0023nk (C2ZY8EA)",
+    "price": 9699,
+    "regular_price": 9979.2,
+    "description": "Ordinateur portable Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0023nk (C2ZY8EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46661",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46661-ordinateur-portable-convertible-2-en-1-hp-omnibook-5-flip-14-fp0023nk-c2zy8ea.html"
+  },
+  {
+    "name": "Ordinateur Portable HP ProBook 440 G10 (B39P2AT)",
+    "price": 9799,
+    "regular_price": 10619,
+    "description": "Ordinateur portable Ordinateur Portable HP ProBook 440 G10 (B39P2AT). Performances optimales pour tous vos besoins.",
+    "reference": "REF46346",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46346-ordinateur-portable-hp-probook-440-g10-b39p2at.html"
+  },
+  {
+    "name": "Ordinateur portable Convertible HP Pavilion x360 2-in-1 14-ek1001nk (845L4EA)",
+    "price": 9799,
+    "regular_price": 11988,
+    "description": "Ordinateur portable Ordinateur portable Convertible HP Pavilion x360 2-in-1 14-ek1001nk (845L4EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF15657",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15657-ordinateur-portable-hp-pavilion-x360-2-in-1-14-ek1001nk-845l4ea.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo ThinkBook 14 Gen 8 IAL (21SJ004HTP)",
+    "price": 9799,
+    "regular_price": 11867,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo ThinkBook 14 Gen 8 IAL (21SJ004HTP). Performances optimales pour tous vos besoins.",
+    "reference": "REF46305",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46305-ordinateur-portable-lenovo-thinkbook-14-gen-8-ial-21sj004htp.html"
+  },
+  {
+    "name": "Ordinateur portable Asus VivoBook 15 R565",
+    "price": 9799,
+    "regular_price": 12336,
+    "description": "Ordinateur portable Ordinateur portable Asus VivoBook 15 R565. Performances optimales pour tous vos besoins.",
+    "reference": "REF13459",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/13459-ordinateur-portable-asus-vivobook-15-r565ep-br313t-90nb0tz2-m04430.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer TravelMate P2 15 (NX.BLSEF.008)",
+    "price": 10499,
+    "regular_price": 11491.2,
+    "description": "Ordinateur portable Ordinateur Portable Acer TravelMate P2 15 (NX.BLSEF.008). Performances optimales pour tous vos besoins.",
+    "reference": "REF46950",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46950-ordinateur-portable-acer-travelmate-p2-15-nxblsef008.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo IdeaPad Slim 5 16IMH9 (83DC005KFE)",
+    "price": 9999,
+    "regular_price": 14496,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo IdeaPad Slim 5 16IMH9 (83DC005KFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF24976",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24976-ordinateur-portable-lenovo-ideapad-slim-5-16imh9-83dc005kfe.html"
+  },
+  {
+    "name": "Ordinateur portable Dell Pro 16 PC16250 (DP16-C5-FD)",
+    "price": 10099,
+    "regular_price": 10099,
+    "description": "Ordinateur portable Ordinateur portable Dell Pro 16 PC16250 (DP16-C5-FD). Performances optimales pour tous vos besoins.",
+    "reference": "REF46529",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46529-ordinateur-portable-dell-pro-16-pc16250-dp16-c5-fd.html"
+  },
+  {
+    "name": "Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0015nia (C0YP4EA)",
+    "price": 10199,
+    "regular_price": 10409.76,
+    "description": "Ordinateur portable Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0015nia (C0YP4EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46976",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46976-ordinateur-portable-convertible-2-en-1-hp-omnibook-5-flip-14-fp0015nia-c0yp4ea.html"
+  },
+  {
+    "name": "Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0005nk (BU6V2EA)",
+    "price": 10199,
+    "regular_price": 10497.6,
+    "description": "Ordinateur portable Ordinateur Portable Convertible 2-en-1 HP OmniBook 5 Flip 14-fp0005nk (BU6V2EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF46491",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46491-ordinateur-portable-convertible-2-en-1-hp-omnibook-5-flip-14-fp0005nk-bu6v2ea.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer TravelMate P2 15 (NX.BLSEF.007)",
+    "price": 10699,
+    "regular_price": 12168,
+    "description": "Ordinateur portable Ordinateur Portable Acer TravelMate P2 15 (NX.BLSEF.007). Performances optimales pour tous vos besoins.",
+    "reference": "REF46952",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46952-ordinateur-portable-acer-travelmate-p2-15-nxblsef007.html"
+  },
+  {
+    "name": "Ordinateur portable Gaming Lenovo LOQ 15IRX9 (83DV018AFE)",
+    "price": 10699,
+    "regular_price": 10929.6,
+    "description": "Ordinateur portable Ordinateur portable Gaming Lenovo LOQ 15IRX9 (83DV018AFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF46625",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46625-ordinateur-portable-gaming-lenovo-loq-15irx9-83dv018afe.html"
+  },
+  {
+    "name": "Ordinateur portable Dell Pro 16 PC16250 (DP16-C5-W)",
+    "price": 10799,
+    "regular_price": 11599,
+    "description": "Ordinateur portable Ordinateur portable Dell Pro 16 PC16250 (DP16-C5-W). Performances optimales pour tous vos besoins.",
+    "reference": "REF46530",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46530-ordinateur-portable-dell-pro-16-pc16250-dp16-c5-w.html"
+  },
+  {
+    "name": "Ordinateur Portable Acer aspire 14 Ai (NX.JFVEF.00Q)",
+    "price": 11099,
+    "regular_price": 11505.6,
+    "description": "Ordinateur portable Ordinateur Portable Acer aspire 14 Ai (NX.JFVEF.00Q). Performances optimales pour tous vos besoins.",
+    "reference": "REF46951",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46951-ordinateur-portable-acer-aspire-14-ai-nxjfvef00q.html"
+  },
+  {
+    "name": "Ordinateur portable Lenovo IdeaPad Slim 5 16AHP9 (83DD004WFE)",
+    "price": 11099,
+    "regular_price": 13380,
+    "description": "Ordinateur portable Ordinateur portable Lenovo IdeaPad Slim 5 16AHP9 (83DD004WFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF24977",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24977-ordinateur-portable-lenovo-ideapad-slim-5-16ahp9-83dd004wfe.html"
+  },
+  {
+    "name": "Ordinateur portable de gaming Dell G5 15 (VULCANAG5-5590)",
+    "price": 11099,
+    "regular_price": 22932,
+    "description": "Ordinateur portable Ordinateur portable de gaming Dell G5 15 (VULCANAG5-5590). Performances optimales pour tous vos besoins.",
+    "reference": "REF12438",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/12438-ordinateur-portable-de-gaming-dell-g5-15-vulcanag5-5590.html"
+  },
+  {
+    "name": "Ordinateur Portable Lenovo Thinkpad E16 Gen 3 (21SR001MFE)",
+    "price": 11199,
+    "regular_price": 13487,
+    "description": "Ordinateur portable Ordinateur Portable Lenovo Thinkpad E16 Gen 3 (21SR001MFE). Performances optimales pour tous vos besoins.",
+    "reference": "REF46343",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/46343-ordinateur-portable-lenovo-thinkpad-e16-gen-3-21sr001mfe.html"
+  },
+  {
+    "name": "Ordinateur portable HP ProBook 460 G11 (A38F5ET)",
+    "price": 11299,
+    "regular_price": 12599,
+    "description": "Ordinateur portable Ordinateur portable HP ProBook 460 G11 (A38F5ET). Performances optimales pour tous vos besoins.",
+    "reference": "REF24189",
+    "images": [
+      "https://www.iris.ma/themes/Electshop/assets/img/codezeel/image_loading.svg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/24189-ordinateur-portable-hp-probook-460-g11-a38f5et.html"
+  },
+  {
+    "name": "Ordinateur portable HP 14-ep0004nk (886J1EA)",
+    "price": 11299,
+    "regular_price": 13599,
+    "description": "Ordinateur portable Ordinateur portable HP 14-ep0004nk (886J1EA). Performances optimales pour tous vos besoins.",
+    "reference": "REF15636",
+    "images": [
+      "https://www.iris.ma/68237-listing/ordinateur-portable-hp-14-ep0004nk-886j1ea.jpg"
+    ],
+    "availability": 1,
+    "url": "https://www.iris.ma/15636-ordinateur-portable-hp-14-ep0004nk-886j1ea.html"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "1": {
+    "name": "Root",
+    "parent_id": 0
+  },
+  "2": {
+    "name": "Home",
+    "parent_id": 1
+  }
+}

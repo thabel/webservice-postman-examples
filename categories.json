@@ -1,0 +1,382 @@
+{
+	"info": {
+		"_postman_id": "categories-collection",
+		"name": "PrestaShop Categories Creation",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Create Category - Imprimante & Scanner",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Imprimante & Scanner]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[imprimante-scanner]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Imprimantes, scanners et accessoires d'impression]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Ordinateur",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Ordinateur]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[ordinateur]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Ordinateurs portables, fixes et accessoires informatiques]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Consommables",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Consommables]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[consommables]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Cartouches d'encre, toners et fournitures d'impression]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Écran/Moniteur",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Écran/Moniteur]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[ecran-moniteur]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Écrans et moniteurs informatiques]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Onduleur",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Onduleur]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[onduleur]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Onduleurs et protection électrique]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Périphérique",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Périphérique]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[peripherique]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Périphériques informatiques et accessoires]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Tablette graphique",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Tablette graphique]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[tablette-graphique]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Tablettes graphiques et accessoires]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Image & son",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Image & son]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[image-son]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Équipements audio, vidéo et photographie]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Réseaux",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Réseaux]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[reseaux]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Équipements réseau et connectivité]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Téléphonie",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Téléphonie]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[telephonie]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Téléphones et accessoires mobiles]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Destructeur de papiers",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Destructeur de papiers]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[destructeur-de-papiers]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Destructeurs de documents et sécurité]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Rack informatique",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Rack informatique]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[rack-informatique]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Armoires et baies informatiques]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Category - Carte cadeau",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<prestashop xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n<category>\n    <name>\n        <language id=\"1\"><![CDATA[Carte cadeau]]></language>\n    </name>\n    <link_rewrite>\n        <language id=\"1\"><![CDATA[carte-cadeau]]></language>\n    </link_rewrite>\n    <description>\n        <language id=\"1\"><![CDATA[Cartes cadeaux et bons d'achat]]></language>\n    </description>\n    <active>1</active>\n    <id_parent>2</id_parent>\n</category>\n</prestashop>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{webservice_url}}/api/categories",
+					"host": [
+						"{{webservice_url}}"
+					],
+					"path": [
+						"api",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "basic",
+		"basic": [
+			{
+				"key": "username",
+				"value": "{{webservice_key}}",
+				"type": "string"
+			}
+		]
+	},
+	"variable": [
+		{
+			"key": "webservice_key",
+			"value": "XY7ZUT9B13HDJIYMWSM78Y7W72SAMQ5I",
+			"type": "string"
+		},
+		{
+			"key": "webservice_url",
+			"value": "localhost:8001",
+			"type": "string"
+		}
+	]
+}

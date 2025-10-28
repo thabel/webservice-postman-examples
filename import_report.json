@@ -1,0 +1,18 @@
+{
+  "timestamp": 1761138587.1749122,
+  "created_products": [
+    {
+      "id": "186",
+      "name": "Epson EcoTank L3250 Imprimante multifonction à réservoirs...",
+      "reference": "REF13770"
+    },
+    {
+      "id": "187",
+      "name": "Canon PIXMA G3430 Imprimante multifonction à réservoirs...",
+      "reference": "REF15905"
+    }
+  ],
+  "failed_products": [],
+  "total_processed": 2,
+  "next_start": 2
+}
