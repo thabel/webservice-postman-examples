@@ -1,4 +1,17 @@
 {
   "Root": 1,
-  "Home": 2
+  "Home": 2,
+  "Ordinateurs": 217,
+  "PC portable": 218,
+  "PC de Bureau": 219,
+  "Station de travail": 220,
+  "Mini PC": 221,
+  "Impression & Numérisation": 222,
+  "Imprimante jet d'encre": 223,
+  "Imprimante jet d'encre multifonction": 224,
+  "Imprimantes laser couleur": 225,
+  "Imprimante laser multifonction monochrome": 226,
+  "Imprimante laser multifonction couleur": 227,
+  "Imprimante et traceur grand forma": 228,
+  "Scanner": 229
 }

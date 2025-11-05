@@ -1,18 +1,14 @@
 {
-  "timestamp": 1761138587.1749122,
+  "timestamp": 1761913999.1632552,
   "created_products": [
     {
-      "id": "186",
-      "name": "Epson EcoTank L3250 Imprimante multifonction à réservoirs...",
-      "reference": "REF13770"
-    },
-    {
-      "id": "187",
-      "name": "Canon PIXMA G3430 Imprimante multifonction à réservoirs...",
-      "reference": "REF15905"
+      "id": "299",
+      "name": "Ordinateur portable HP 15-dw3019nk – i3 11th (2R0N2EA)",
+      "reference": "",
+      "category": "Pc portable"
     }
   ],
   "failed_products": [],
-  "total_processed": 2,
-  "next_start": 2
+  "total_processed": 1,
+  "next_start": 1
 }

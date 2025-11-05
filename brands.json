@@ -1,0 +1,44 @@
+{
+  "brands": [
+    {
+      "name": "HP",
+      "logo": "https://duga.ma/wp-content/uploads/2024/05/hp.png",
+      "description": "HP - Hewlett Packard, leader mondial des solutions informatiques"
+    },
+    {
+      "name": "Lenovo",
+      "logo": "https://duga.ma/wp-content/uploads/2024/05/lenovo.png",
+      "description": "Lenovo, fabricant mondial d'ordinateurs et de solutions technologiques"
+    },
+    {
+      "name": "MSI",
+      "logo": "https://www.iris.ma/img/m/131.jpg",
+      "description": "MSI, spécialiste des ordinateurs gaming et solutions haute performance"
+    },
+    {
+      "name": "Epson",
+      "logo": "https://www.iris.ma/img/m/30.png",
+      "description": "Epson, expert en solutions d'impression et de projection"
+    },
+    {
+      "name": "Canon",
+      "logo": "https://www.iris.ma/img/m/45.png",
+      "description": "Canon, leader mondial en solutions d'imagerie et d'impression"
+    },
+    {
+      "name": "Dell",
+      "logo": "https://duga.ma/wp-content/uploads/2024/05/dell.png",
+      "description": "Dell Technologies, solutions informatiques pour entreprises et particuliers"
+    },
+    {
+      "name": "Asus",
+      "logo": "https://duga.ma/wp-content/uploads/2024/05/asus.png",
+      "description": "ASUS, innovation dans les ordinateurs et composants informatiques"
+    },
+    {
+      "name": "Acer",
+      "logo": "https://duga.ma/wp-content/uploads/2024/05/acer.png",
+      "description": "Acer, fabricant d'ordinateurs et de solutions numériques"
+    }
+  ]
+}

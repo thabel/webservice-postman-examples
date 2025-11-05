@@ -42,7 +42,7 @@ def fetch_all_categories(webservice_url, webservice_key):
                     category_name = str(name_data)
                 
                 category_map[category_id] = {
-                    'name': category_name,
+                    'name': category_name.lower().strip(),
                     'parent_id': parent_id
                 }
                 
