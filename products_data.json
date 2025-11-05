@@ -1,7 +1,7 @@
 [
   {
     "url": "https://duga.ma/pc-portable/ordinateur-portable-hp-15-dw3019nk-i3-11th-2r0n2ea/",
-    "scraped_at": "2025-10-31 13:32:24",
+    "scraped_at": "2025-11-05 17:08:25",
     "name": "Ordinateur portable HP 15-dw3019nk – i3 11th (2R0N2EA)",
     "category": "Pc portable",
     "regular_price": 5709.0,
@@ -10,15 +10,49 @@
     "stock_status": "En stock",
     "short_description": "Intel® Core™ i3-1115G4 (jusqu’à 4,1 GHz avec la technologie Intel® Turbo Boost, mémoire cache L3 6 Mo, 2 cœurs)RAM: 4 Go de mémoire RAM DDR4-2666 MHz (1 x 4 Go)Disque dur: 256 Go SSD PCIe® NVMe™ M.2Écran: HD d’une diagonale de 39,6 cm (15,6 pouces) (1366 x 768), micro-bords, antireflet, 250 nits, 45 % NTSCCarte graphique: Intel® UHDClavier: Noir profond, de grande taille avec pavé numérique – Français (AZERTY)Windows 10 Famille 64",
     "images": [
-      "https://duga.ma/wp-content/uploads/2024/12/96064239_5466361000.jpg", 
+      "https://duga.ma/wp-content/uploads/2024/12/96064239_4574153934.jpg",
+      "https://duga.ma/wp-content/uploads/2024/12/96064239_5466361000.jpg",
+      "https://duga.ma/wp-content/uploads/2024/12/96064239_6538787151-1.jpg",
       "https://duga.ma/wp-content/uploads/2024/12/96064239_6538787151.jpg",
       "https://duga.ma/wp-content/uploads/2024/12/96064239_5512300698.jpg",
-      "https://duga.ma/wp-content/uploads/2024/12/96064239_3310654994.jpg",
-      "https://duga.ma/wp-content/uploads/2024/12/96064239_4574153934.jpg",
-      "https://duga.ma/wp-content/uploads/2024/12/96064239_6538787151-1.jpg",
-      "https://duga.ma/wp-content/uploads/2024/12/96064239_5533540341.jpg"
+      "https://duga.ma/wp-content/uploads/2024/12/96064239_5533540341.jpg",
+      "https://duga.ma/wp-content/uploads/2024/12/96064239_3310654994.jpg"
     ],
-    "specifications": {},
+    "specifications": {
+      "Processeur": "Intel® Core™ i3-1115G4 (jusqu’à 4,1 GHz avec la technologie Intel® Turbo Boost, 6 Mo de mémoire cache L3, 2 cœurs, 4 threads)",
+      "Mémoire RAM": "4 Go de mémoire RAM DDR4-2666 MHz (1 x 4 Go)",
+      "Disque Dur": "256 Go SSD PCIe® NVMe™ M.2",
+      "Écran": "HD d’une diagonale de 39,6 cm (15,6 pouces) (1366 x 768), micro-bords, antireflet, 250 nits, 45 % NTSC",
+      "Carte Graphique": "Intel® UHD intégrés",
+      "Audio": "Doubles haut-parleurs",
+      "Clavier": "Clavier noir profond, de grande taille avec pavé numérique, Français (AZERTY)",
+      "Bluetooth": "Bluetooth® 4.2",
+      "Communication sans fil": [
+        "Bluetooth® 4.2",
+        "Wi-Fi® Realtek RTL8821CE-M 802.11a/b/g/n/ac (1x1)"
+      ],
+      "Connectivité": [
+        "1 port HDMI 1.4",
+        "1 port RJ-45",
+        "1 port USB Type-C® vitesse de transfert de 5 Gbit/s",
+        "1 prise adaptateur secteur Smart Pin",
+        "1 prise combinée casque/microphone",
+        "2 ports USB Type-A, vitesse de transfert de 5 Gbit/s"
+      ],
+      "Connecteurs FILTER": [
+        "HDMI",
+        "USB Type C"
+      ],
+      "Périphérique de pointage": [
+        "Pavé tactile avec prise en charge des gestes multipoints",
+        "Prise en charge du pavé tactile de précision"
+      ],
+      "Type de batterie / autonomie": "Li-ion 3 cellules 41 Wh",
+      "Système D'exploitation": "Windows",
+      "Logements d'extension": "Lecteur de cartes multimédias SD multiformat",
+      "Carte réseau Ethernet": "LAN GbE 10/100/1000 intégré",
+      "Alimentation": "45W AC Adapter"
+    },
     "description": "Intel® Core™ i3-1115G4 (jusqu’à 4,1 GHz avec la technologie Intel® Turbo Boost, mémoire cache L3 6 Mo, 2 cœurs)RAM: 4 Go de mémoire RAM DDR4-2666 MHz (1 x 4 Go)Disque dur: 256 Go SSD PCIe® NVMe™ M.2Écran: HD d’une diagonale de 39,6 cm (15,6 pouces) (1366 x 768), micro-bords, antireflet, 250 nits, 45 % NTSCCarte graphique: Intel® UHDClavier: Noir profond, de grande taille avec pavé numérique – Français (AZERTY)Windows 10 Famille 64\n\n\n\n",
     "brand": "HP"
   }

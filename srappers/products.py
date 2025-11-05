@@ -99,8 +99,8 @@ class DugaScraper:
             # Images
             product_data['images'] = self.extract_images(soup)
             
-            # Spécifications techniques
-            product_data['specifications'] = self.extract_specifications(soup)
+            # Spécifications techniques - version améliorée
+            product_data['specifications'] = self.extract_specifications_improved(soup)
             
             # Description complète
             product_data['description'] = self.extract_description(soup)
@@ -135,43 +135,46 @@ class DugaScraper:
         # Éliminer les doublons
         return list(set(images))
     
-    def extract_specifications(self, soup):
-        """Extrait les spécifications techniques"""
+    def extract_specifications_improved(self, soup):
+        """Extrait les spécifications techniques de la structure ul.duga-product-specs-attributes"""
         specs = {}
         
-        # Section spécifications
-        specs_section = soup.find('section', class_='duga-product-description')
-        if specs_section:
-            # Recherche des tables de spécifications
-            tables = specs_section.find_all('table')
-            for table in tables:
-                rows = table.find_all('tr')
-                for row in rows:
-                    cells = row.find_all(['th', 'td'])
-                    if len(cells) >= 2:
-                        key = cells[0].get_text(strip=True)
-                        value = cells[1].get_text(strip=True)
-                        if key and value:
-                            specs[key] = value
+        # Recherche de la liste des spécifications
+        specs_list = soup.find('ul', class_='duga-product-specs-attributes')
         
-        # Section fiche technique
-        tech_specs_section = soup.find('section', id='specifications')
-        if tech_specs_section:
-            attributes = tech_specs_section.find_all('li', class_='duga-product-specs-attribute')
-            for attr in attributes:
-                h6 = attr.find('h6')
-                if h6:
-                    key = h6.get_text(strip=True)
+        if specs_list:
+            # Parcourir chaque élément de spécification
+            spec_items = specs_list.find_all('li', class_='duga-product-specs-attribute')
+            
+            for item in spec_items:
+                # Extraire le nom de la caractéristique (h6)
+                spec_name_element = item.find('h6')
+                if spec_name_element:
+                    spec_name = spec_name_element.get_text(strip=True)
+                    
+                    # Extraire les valeurs (contenu des li dans ul)
                     values = []
-                    ul = attr.find('ul')
-                    if ul:
-                        li_items = ul.find_all('li')
-                        for li in li_items:
-                            values.append(li.get_text(strip=True))
-                    if values:
-                        specs[key] = values if len(values) > 1 else values[0]
+                    value_list = item.find('ul')
+                    if value_list:
+                        value_items = value_list.find_all('li')
+                        for value_item in value_items:
+                            # Extraire le texte de chaque valeur
+                            value_text = value_item.get_text(strip=True)
+                            if value_text:
+                                values.append(value_text)
+                    
+                    # Stocker dans le dictionnaire
+                    if spec_name and values:
+                        if len(values) == 1:
+                            specs[spec_name] = values[0]
+                        else:
+                            specs[spec_name] = values
         
         return specs
+    
+    def extract_specifications(self, soup):
+        """Ancienne méthode pour compatibilité"""
+        return self.extract_specifications_improved(soup)
     
     def extract_description(self, soup):
         """Extrait la description complète du produit"""
@@ -200,7 +203,8 @@ class DugaScraper:
         """Scrape plusieurs produits et sauvegarde dans un fichier JSON"""
         products = []
         
-        for url in urls:
+        for i, url in enumerate(urls, 1):
+            logger.info(f"Scraping du produit {i}/{len(urls)}")
             product_data = self.extract_product_data(url)
             if product_data:
                 products.append(product_data)
@@ -217,7 +221,7 @@ class DugaScraper:
 def main():
     scraper = DugaScraper()
     
-    # Liste des URLs à scraper (vous pouvez modifier cette liste)
+    # Liste des URLs à scraper
     urls = [
         "https://duga.ma/pc-portable/ordinateur-portable-hp-15-dw3019nk-i3-11th-2r0n2ea/",
         # Ajoutez d'autres URLs ici
@@ -226,7 +230,23 @@ def main():
     # Scraping des produits
     products = scraper.scrape_multiple_products(urls)
     
-    print(f"Scraping terminé. {len(products)} produits sauvegardés.")
+    # Afficher un résumé
+    print(f"\nScraping terminé. {len(products)} produits sauvegardés.")
+    
+    if products:
+        print(f"\nExemple de données extraites pour le premier produit:")
+        first_product = products[0]
+        print(f"Nom: {first_product.get('name', 'N/A')}")
+        print(f"Référence: {first_product.get('reference', 'N/A')}")
+        print(f"Prix: {first_product.get('sale_price', 'N/A')} DH")
+        print(f"Spécifications extraites: {len(first_product.get('specifications', {}))}")
+        
+        # Afficher quelques spécifications
+        specs = first_product.get('specifications', {})
+        if specs:
+            print("\nQuelques spécifications:")
+            for i, (key, value) in enumerate(list(specs.items())[:5]):
+                print(f"  {key}: {value}")
 
 if __name__ == "__main__":
     main()
