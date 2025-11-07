@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 import json
 import requests
 from requests.auth import HTTPBasicAuth
@@ -7,6 +8,164 @@ from xml.etree.ElementTree import Element, SubElement, tostring
 import os
 import random
 import re
+
+class FeatureManager:
+    def __init__(self, webservice_url, webservice_key):
+        self.webservice_url = webservice_url
+        self.webservice_key = webservice_key
+        self.auth = HTTPBasicAuth(webservice_key, '')
+        self.features_data = self.load_features_data()
+    
+    def load_features_data(self):
+        """Charger les données des features depuis le fichier JSON"""
+        try:
+            with open('features.json', 'r', encoding='utf-8') as f:
+                return json.load(f)
+        except FileNotFoundError:
+            print("❌ Fichier features.json non trouvé")
+            return {"features": {}, "feature_values": {}}
+    
+    def map_specification_to_features(self, specifications):
+        """Mapper les spécifications du produit vers les features PrestaShop"""
+        feature_associations = []
+        
+        # Mapping des clés de spécifications vers les IDs de features
+        feature_mapping = {
+            "Processeur": "9",
+            "Mémoire RAM": "10", 
+            "Type de disques durs": "11",
+            "Disque Dur": "11",  # Alias
+            "Carte Graphique": "12",
+            "Carte graphique": "12",  # Alias
+            "Connecteurs": "13",
+            "Connectivité": "13",  # Alias
+            "Connecteurs FILTER": "13",  # Alias
+            "Clavier": "14",
+            "Audio": "15",
+            "Écran": "16",
+            "Ecran": "16",  # Alias
+            "Ecran tactile": "17",
+            "Taille écran": "18",
+            "Taille Écran": "18",  # Alias
+            "Couleurs": "19",
+            "Ethernet": "20",
+            "Wifi": "21",
+            "Bluetooth": "21"  # Même feature que Wifi
+        }
+        
+        for spec_key, spec_value in specifications.items():
+            feature_id = feature_mapping.get(spec_key)
+            
+            if feature_id and feature_id in self.features_data["feature_values"]:
+                # Trouver la valeur de feature correspondante
+                feature_value_id = self.find_feature_value_id(feature_id, spec_value)
+                
+                if feature_value_id:
+                    feature_associations.append({
+                        'id': feature_id,
+                        'id_feature_value': feature_value_id
+                    })
+                    print(f"    ✅ Feature mappée: {spec_key} -> {spec_value}")
+                else:
+                    print(f"    ⚠️  Valeur non trouvée pour {spec_key}: {spec_value}")
+        
+        return feature_associations
+    
+    def find_feature_value_id(self, feature_id, spec_value):
+        """Trouver l'ID de la valeur de feature correspondante"""
+        if feature_id not in self.features_data["feature_values"]:
+            return None
+        
+        feature_values = self.features_data["feature_values"][feature_id]
+        spec_value_lower = str(spec_value).lower()
+        
+        # Recherche exacte d'abord
+        for value_id, value_name in feature_values.items():
+            if str(value_name).lower() in spec_value_lower or spec_value_lower in str(value_name).lower():
+                return value_id
+        
+        # Recherche par mots-clés pour les cas spécifiques
+        return self.fuzzy_match_feature(feature_id, spec_value, feature_values)
+    
+    def fuzzy_match_feature(self, feature_id, spec_value, feature_values):
+        """Matching approximatif pour les valeurs complexes"""
+        spec_text = str(spec_value).lower()
+        
+        if feature_id == "9":  # Processeur
+            if "i3" in spec_text: return "46"
+            elif "i5" in spec_text: return "43" 
+            elif "i7" in spec_text: return "42"
+            elif "i9" in spec_text: return "50"
+            elif "ryzen 3" in spec_text: return "56"
+            elif "ryzen 5" in spec_text: return "49"
+            elif "ryzen 7" in spec_text: return "48"
+            elif "celeron" in spec_text: return "47"
+            elif "m2" in spec_text: return "54"
+            elif "m3" in spec_text: return "52"
+            elif "ultra 7" in spec_text: return "44"
+            elif "ultra 5" in spec_text: return "45"
+            elif "ultra 9" in spec_text: return "51"
+            elif "core 5" in spec_text: return "55"
+        
+        elif feature_id == "10":  # RAM
+            if "4 go" in spec_text: return "59"
+            elif "8 go" in spec_text: return "57"
+            elif "16 go" in spec_text: return "58"
+            elif "32 go" in spec_text: return "60"
+            elif "64 go" in spec_text: return "61"
+            elif "24" in spec_text: return "62"
+        
+        elif feature_id == "11":  # Disque dur
+            if "nvme" in spec_text: return "63"
+            elif "ssd" in spec_text: return "65"
+            elif "hdd" in spec_text: return "64"
+        
+        elif feature_id == "12":  # Carte graphique
+            if "intel" in spec_text: return "66"
+            elif "nvidia" in spec_text: return "67"
+            elif "amd" in spec_text: return "68"
+        
+        elif feature_id == "13":  # Connecteurs
+            if "type c" in spec_text or "usb-c" in spec_text: return "69"
+            elif "hdmi" in spec_text: return "70"
+            elif "display" in spec_text: return "71"
+            elif "usb 2.0" in spec_text or "usb 2" in spec_text: return "72"
+        
+        elif feature_id == "14":  # Clavier
+            if "azerty" in spec_text or "français" in spec_text: return "73"
+            elif "backlit" in spec_text or "rétroéclairé" in spec_text: return "74"
+        
+        elif feature_id == "15":  # Audio
+            if "haut-parleurs" in spec_text: return "75"
+            elif "hd audio" in spec_text: return "76"
+            elif "cirrus logic" in spec_text: return "77"
+        
+        elif feature_id == "16" or feature_id == "18":  # Écran / Taille écran
+            if "14" in spec_text: return "78" if feature_id == "16" else "84"
+            elif "15.6" in spec_text or "15,6" in spec_text: return "86"
+            elif "15" in spec_text: return "79" if feature_id == "16" else "83"
+            elif "16" in spec_text: return "80" if feature_id == "16" else "85"
+            elif "13" in spec_text: return "87"
+        
+        elif feature_id == "17":  # Ecran tactile
+            if any(word in spec_text for word in ["oui", "yes", "touch", "tactile"]): 
+                return "81"
+            else: 
+                return "82"
+        
+        elif feature_id == "19":  # Couleurs
+            if "silver" in spec_text or "argent" in spec_text: return "88"
+            elif "noir" in spec_text: return "89"
+            elif "luna grey" in spec_text: return "90"
+            elif "gris arctique" in spec_text: return "92"
+        
+        elif feature_id == "20" or feature_id == "21":  # Ethernet/Wifi
+            if any(word in spec_text for word in ["oui", "yes", "wifi", "ethernet", "lan", "sans fil"]): 
+                return "93" if feature_id == "20" else "95"
+            else: 
+                return "94" if feature_id == "20" else "96"
+        
+        return None
 
 class PrestaShopSynopsisImporter:
     def __init__(self, webservice_url, webservice_key):
@@ -161,6 +320,23 @@ class PrestaShopSynopsisImporter:
         SubElement(stock_available, 'id')
         SubElement(stock_available, 'id_product_attribute').text = '0'
         
+        # 🔥 NOUVEAU: Associations des features
+        product_features = SubElement(associations, 'product_features')
+        
+        # Mapper les spécifications vers les features
+        if hasattr(self, 'feature_manager'):
+            specifications = product_data.get('specifications', {})
+            feature_associations = self.feature_manager.map_specification_to_features(specifications)
+            
+            for feature in feature_associations:
+                product_feature = SubElement(product_features, 'product_feature')
+                feature_id_elem = SubElement(product_feature, 'id')
+                feature_id_elem.text = feature['id']
+                feature_value_id_elem = SubElement(product_feature, 'id_feature_value')
+                feature_value_id_elem.text = feature['id_feature_value']
+            
+            print(f"    📋 {len(feature_associations)} features associées")
+        
         return prestashop
     
     def validate_product_data(self, product_data):
@@ -198,6 +374,7 @@ class DugaSynopsisImporter(PrestaShopSynopsisImporter):
     def __init__(self, webservice_url, webservice_key):
         super().__init__(webservice_url, webservice_key)
         self.image_downloader = ImageDownloader()
+        self.feature_manager = FeatureManager(webservice_url, webservice_key)  # ← AJOUT
     
     def load_category_mapping(self):
         """Charger le mapping des catégories"""
@@ -256,7 +433,8 @@ class DugaSynopsisImporter(PrestaShopSynopsisImporter):
             'reference': product_data.get('reference', ''),
             'category': product_data.get('category', 'PC portable'),
             'description': self.create_description(product_data),
-            'slug': self.generate_slug(product_data.get('name', ''))
+            'slug': self.generate_slug(product_data.get('name', '')),
+            'specifications': self.clean_specifications(product_data.get('specifications', {}))  # ← AJOUT
         }
         
         # S'assurer que le prix est un float
@@ -264,6 +442,22 @@ class DugaSynopsisImporter(PrestaShopSynopsisImporter):
         formatted['regular_price'] = float(formatted['regular_price'])
         
         return formatted
+    
+    def clean_specifications(self, specifications):
+        """Nettoyer et normaliser les spécifications"""
+        cleaned = {}
+        
+        for key, value in specifications.items():
+            # Normaliser les clés
+            clean_key = key.strip()
+            
+            # Gérer les différents types de valeurs
+            if isinstance(value, list):
+                cleaned[clean_key] = ', '.join(str(v) for v in value)
+            else:
+                cleaned[clean_key] = str(value)
+        
+        return cleaned
     
     def create_description(self, product_data):
         """Créer une description complète"""

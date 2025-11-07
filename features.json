@@ -1,0 +1,100 @@
+{
+    "features": {
+        "Processeur": "9",
+        "Mémoire RAM": "10",
+        "Type de disques durs": "11",
+        "Carte graphique": "12",
+        "Connecteurs": "13",
+        "Clavier": "14",
+        "Audio": "15",
+        "Ecran": "16",
+        "Ecran tactile": "17",
+        "Taille écran": "18",
+        "Couleurs": "19",
+        "Ethernet": "20",
+        "Wifi": "21"
+    },
+    "feature_values": {
+        "9": {
+            "42": "Intel Core i7",
+            "43": "Intel Core i5",
+            "44": "Intel Core Ultra 7",
+            "45": "Intel Core Ultra 5",
+            "46": "Intel Core i3",
+            "47": "Intel Celeron",
+            "48": "AMD Ryzen 7",
+            "49": "AMD Ryzen 5",
+            "50": "Intel Core i9",
+            "51": "Intel Core Ultra 9",
+            "52": "Apple M3",
+            "53": "Intel série N",
+            "54": "Apple M2",
+            "55": "Intel Core 5",
+            "56": "AMD Ryzen 3"
+        },
+        "10": {
+            "57": "8 Go",
+            "58": "16 Go",
+            "59": "4 Go",
+            "60": "32 Go",
+            "61": "64 Go",
+            "62": "24Go"
+        },
+        "11": {
+            "63": "SSD Nvme",
+            "64": "HDD SATA",
+            "65": "SSD"
+        },
+        "12": {
+            "66": "Intel",
+            "67": "Nvidia",
+            "68": "AMD"
+        },
+        "13": {
+            "69": "USB Type C",
+            "70": "HDMI",
+            "71": "DISPLAY",
+            "72": "USB 2.0"
+        },
+        "14": {
+            "73": "Clavier AZERTY Français",
+            "74": "Backlit"
+        },
+        "15": {
+            "75": "Doubles haut-parleurs",
+            "76": "High Definition (HD) Audio",
+            "77": "Cirrus Logic® CS42L43"
+        },
+        "16": {
+            "78": "14\" pouces",
+            "79": "15 pouces",
+            "80": "16\""
+        },
+        "17": {
+            "81": "Oui",
+            "82": "Non"
+        },
+        "18": {
+            "83": "15 pouces",
+            "84": "14 pouces",
+            "85": "16 pouces",
+            "86": "15.6 pouce",
+            "87": "13 pouces"
+        },
+        "19": {
+            "88": "Silver",
+            "89": "Noir",
+            "90": "Luna Grey",
+            "91": "Argent",
+            "92": "Gris arctique"
+        },
+        "20": {
+            "93": "Oui",
+            "94": "Non"
+        },
+        "21": {
+            "95": "Oui",
+            "96": "Non"
+        }
+    }
+}
