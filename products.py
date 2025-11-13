@@ -306,8 +306,9 @@ class ProductImporter:
                     product_id = root.find('product/id').text
                     print(f"✅ Produit créé: ID {product_id}")
 
-                    # Créer ou mettre à jour le stock
-                    stock_success = self.create_stock_availability(product_id, quantity=10)
+                    # Créer ou mettre à jour le stock (utiliser la quantité du produit ou défaut 10)
+                    quantity = product_data.get('quantity', 10)
+                    stock_success = self.create_stock_availability(product_id, quantity=quantity)
                     if not stock_success:
                         print(f"⚠️  Attention: Problème avec le stock pour le produit {product_id}")
 

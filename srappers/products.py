@@ -90,7 +90,17 @@ class DugaScraper:
                 stock_text = stock_element.get_text(strip=True)
                 product_data['in_stock'] = 'En stock' in stock_text
                 product_data['stock_status'] = stock_text
-            
+
+            # Quantité - Par défaut 10, peut être extrait si disponible sur la page
+            product_data['quantity'] = 10  # Valeur par défaut
+            # Essayer d'extraire la quantité réelle si disponible
+            qty_element = soup.find('input', class_='qty')
+            if qty_element and qty_element.get('max'):
+                try:
+                    product_data['quantity'] = int(qty_element.get('max'))
+                except (ValueError, TypeError):
+                    product_data['quantity'] = 10
+
             # Description courte
             short_desc_element = soup.find('div', class_='woocommerce-product-details__short-description')
             if short_desc_element:
@@ -179,25 +189,49 @@ class DugaScraper:
     def extract_description(self, soup):
         """Extrait la description complète du produit"""
         description_parts = []
-        
-        # Description courte
+
+        # 1. Description courte WooCommerce
         short_desc = soup.find('div', class_='woocommerce-product-details__short-description')
         if short_desc:
-            description_parts.append(short_desc.get_text(strip=True))
-        
-        # Section "À propos du produit"
+            short_text = short_desc.get_text(strip=True)
+            if short_text:
+                description_parts.append(short_text)
+
+        # 2. Section "À propos du produit" - Duga specific
         about_section = soup.find('section', class_='duga-product-description')
         if about_section:
-            # Prendre le texte des différentes sections
+            # Feature icons section
             feature_icons = about_section.find('div', id='ccs-feature-icons')
             if feature_icons:
-                description_parts.append(feature_icons.get_text(strip=True))
-            
+                feature_text = feature_icons.get_text(strip=True)
+                if feature_text:
+                    description_parts.append(feature_text)
+
+            # Inline content section
             inline_content = about_section.find('div', id='ccs-inline-content')
             if inline_content:
-                description_parts.append(inline_content.get_text(strip=True))
-        
-        return '\n\n'.join(description_parts)
+                # Extract all text content including paragraphs
+                for p in inline_content.find_all(['p', 'div']):
+                    p_text = p.get_text(strip=True)
+                    if p_text and p_text not in description_parts:
+                        description_parts.append(p_text)
+
+        # 3. Fallback: Extract from product tabs or additional sections
+        if len(description_parts) == 0:
+            # Try to find description in tabs or other sections
+            desc_tab = soup.find('div', class_='tab-content')
+            if desc_tab:
+                tab_text = desc_tab.get_text(strip=True)
+                if tab_text:
+                    description_parts.append(tab_text)
+
+        # Join all parts with double newline for readability
+        full_description = '\n\n'.join(description_parts)
+
+        # Clean up extra whitespace
+        full_description = '\n\n'.join([line.strip() for line in full_description.split('\n\n') if line.strip()])
+
+        return full_description if full_description else "Produit non disponible"
     
     def scrape_multiple_products(self, urls, output_file='products_data.json'):
         """Scrape plusieurs produits et sauvegarde dans un fichier JSON"""
