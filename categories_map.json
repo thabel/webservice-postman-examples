@@ -1,62 +1,74 @@
 {
   "1": {
-    "name": "Root",
-    "parent_id": 0
+    "name": "racine",
+    "parent_id": "0"
   },
   "2": {
-    "name": "Home",
-    "parent_id": 1
+    "name": "accueil",
+    "parent_id": "1"
   },
-  "217": {
-    "name": "Ordinateurs",
-    "parent_id": 2
+  "3": {
+    "name": "ordinateurs",
+    "parent_id": "2"
   },
-  "218": {
-    "name": "PC portable",
-    "parent_id": 217
+  "4": {
+    "name": "men",
+    "parent_id": "3"
   },
-  "219": {
-    "name": "PC de Bureau",
-    "parent_id": 217
+  "5": {
+    "name": "women",
+    "parent_id": "3"
   },
-  "220": {
-    "name": "Station de travail",
-    "parent_id": 217
+  "6": {
+    "name": "impression et numérisation",
+    "parent_id": "2"
   },
-  "221": {
-    "name": "Mini PC",
-    "parent_id": 217
+  "7": {
+    "name": "imprimante jet d'encre multifonction",
+    "parent_id": "6"
   },
-  "222": {
-    "name": "Impression & Numérisation",
-    "parent_id": 2
+  "8": {
+    "name": "imprimantes laser monochrome",
+    "parent_id": "6"
   },
-  "223": {
-    "name": "Imprimante jet d'encre",
-    "parent_id": 222
+  "9": {
+    "name": "périphériques",
+    "parent_id": "2"
   },
-  "224": {
-    "name": "Imprimante jet d'encre multifonction",
-    "parent_id": 222
+  "10": {
+    "name": "imprimantes laser",
+    "parent_id": "6"
   },
-  "225": {
-    "name": "Imprimantes laser couleur",
-    "parent_id": 222
+  "11": {
+    "name": "pc portable",
+    "parent_id": "3"
   },
-  "226": {
-    "name": "Imprimante laser multifonction monochrome",
-    "parent_id": 222
+  "12": {
+    "name": "pc de bureau",
+    "parent_id": "3"
   },
-  "227": {
-    "name": "Imprimante laser multifonction couleur",
-    "parent_id": 222
+  "13": {
+    "name": "station de travail",
+    "parent_id": "3"
   },
-  "228": {
-    "name": "Imprimante et traceur grand forma",
-    "parent_id": 222
+  "14": {
+    "name": "mini pc",
+    "parent_id": "3"
   },
-  "229": {
-    "name": "Scanner",
-    "parent_id": 222
+  "15": {
+    "name": "imprimante laser multifonction couleur",
+    "parent_id": "6"
+  },
+  "16": {
+    "name": "imprimante et traceur grand format",
+    "parent_id": "6"
+  },
+  "17": {
+    "name": "imprimante laser multifonction monochrome",
+    "parent_id": "6"
+  },
+  "18": {
+    "name": "imprimantes laser couleur",
+    "parent_id": "6"
   }
 }

@@ -3,17 +3,21 @@ import requests
 from lxml import etree
 import json
 
-WEBSERVICE_URL = "http://localhost:8001/api"
-WEBSERVICE_KEY = "3NNZCPREEERULH2V4GEIY8ZLD4FCCC3H"
-LANG_ID = 2
+WEBSERVICE_URL = "https://laboiteatech.ma/api"
+WEBSERVICE_KEY = "CLEWEBSERVICE123ADMIN&LAB&MA&TH!"
+    
+LANG_ID = 3
 OUTPUT_FILE = "features.json"
 
 def fetch_feature_ids():
     """Get all feature IDs"""
+    print("[*] Fetching feature IDs...")
     r = requests.get(f"{WEBSERVICE_URL}/product_features", auth=(WEBSERVICE_KEY, ''))
     r.raise_for_status()
     root = etree.fromstring(r.content)
-    return [f.get("id") for f in root.xpath("//product_feature")]
+    feature_ids = [f.get("id") for f in root.xpath("//product_feature")]
+    print(f"[+] Found {len(feature_ids)} features")
+    return feature_ids
 
 def fetch_feature_name(fid):
     """Get feature name in the desired language"""
@@ -36,6 +40,7 @@ def fetch_feature_values(fid):
     for fv in root.xpath("//product_feature_value"):
         fvid = fv.get("id")
         feature_values_ids.append(fvid)
+    print(f"  [*] Processing {len(feature_values_ids)} values for feature {fid}...")
     # Now fetch each value's details
     for fvid in feature_values_ids:
         r = requests.get(f"{WEBSERVICE_URL}/product_feature_values/{fvid}",
@@ -55,7 +60,8 @@ if __name__ == "__main__":
     features = {}
     feature_values = {}
 
-    for fid in feature_ids:
+    for i, fid in enumerate(feature_ids, 1):
+        print(f"[*] Processing feature {i}/{len(feature_ids)} (ID: {fid})")
         name = fetch_feature_name(fid)
         features[name] = fid
         feature_values[fid] = fetch_feature_values(fid)

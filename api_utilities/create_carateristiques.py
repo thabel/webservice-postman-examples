@@ -1,9 +1,10 @@
 import requests
 from lxml import etree
 
-WEBSERVICE_URL = "http://localhost:8001/api"
-WEBSERVICE_KEY = "3NNZCPREEERULH2V4GEIY8ZLD4FCCC3H"
-LANG_ID = "2"
+WEBSERVICE_URL = "https://laboiteatech.ma/api"
+WEBSERVICE_KEY = "CLEWEBSERVICE123ADMIN&LAB&MA&TH!"
+    
+LANG_ID = "3"
 
 # Caractéristiques et valeurs
 features = {

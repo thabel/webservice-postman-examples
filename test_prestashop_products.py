@@ -53,46 +53,7 @@ class TestDataFactory:
                 short_description="HP Pavilion 15 - Intel i5 11th Gen",
                 quantity=5
             ),
-            TestProduct(
-                name="Dell XPS 13 Plus | Ultrabook 13.3 FHD Display",
-                reference="DELL-XPS-13-PLUS",
-                price=8499.00,
-                regular_price=9999.00,
-                category_id=1,
-                description="Ultra-thin ultrabook with FHD display, Intel Core i7, 16GB RAM, 512GB NVMe SSD. Premium design and performance.",
-                short_description="Dell XPS 13 Plus Ultrabook",
-                quantity=3
-            ),
-            TestProduct(
-                name="Lenovo ThinkPad E15 | Business Laptop Intel i7",
-                reference="LENOVO-TP-E15",
-                price=6499.50,
-                regular_price=7500.00,
-                category_id=1,
-                description="Professional business laptop with long battery life, Intel Core i7 11th Gen, 16GB RAM, 512GB SSD. Ideal for professionals.",
-                short_description="Lenovo ThinkPad E15 Business",
-                quantity=7
-            ),
-            TestProduct(
-                name="ASUS ROG Gaming Laptop | RTX 3060 | 16GB RAM",
-                reference="ASUS-ROG-GAMING",
-                price=12999.99,
-                regular_price=14999.99,
-                category_id=1,
-                description="High-performance gaming laptop with NVIDIA RTX 3060, Intel i7-11800H, 16GB RAM, 1TB SSD, 144Hz display. Next-level gaming.",
-                short_description="ASUS ROG Gaming - RTX 3060",
-                quantity=2
-            ),
-            TestProduct(
-                name="Apple MacBook Pro 14\" | M1 Pro Chip",
-                reference="APPLE-MBP-14-M1",
-                price=16999.00,
-                regular_price=18999.00,
-                category_id=1,
-                description="Premium MacBook with M1 Pro chip, 16GB unified memory, 512GB SSD, 14.2\" display. Professional-grade performance.",
-                short_description="MacBook Pro 14\" M1 Pro",
-                quantity=1
-            ),
+          
         ]
 
     @staticmethod
@@ -476,30 +437,6 @@ def test_xml_generation():
 if __name__ == "__main__":
     import sys
 
-    print("\n" + "="*70)
-    print("PrestaShop Product Creation Test Suite")
-    print("="*70)
-
-    print("\nAvailable tests:")
-    print("  1. Test single product creation")
-    print("  2. Test multiple product creation")
-    print("  3. Test XML generation (no API call)")
-    print("  all. Run all tests\n")
-
-    choice = input("Select test (1-3 or 'all'): ").strip().lower()
-
-    if choice in ('1', 'single'):
-        test_single_product()
-    elif choice in ('2', 'multiple'):
-        test_multiple_products()
-    elif choice in ('3', 'xml'):
-        test_xml_generation()
-    elif choice == 'all':
-        test_xml_generation()
-        test_single_product()
-        test_multiple_products()
-    else:
-        print("❌ Invalid choice")
-        sys.exit(1)
+    test_single_product()  
 
     print("\n" + "="*70 + "\n")

@@ -4,10 +4,15 @@ import requests
 from requests.auth import HTTPBasicAuth
 import time
 import xml.etree.ElementTree as ET
-from xml.etree.ElementTree import Element, SubElement, tostring
+from xml.etree.ElementTree import Element, SubElement, fromstring, tostring
 import os
 import random
 import re
+from PIL import Image
+import io
+
+from FeatureMatcher import FeatureMatcher
+from constants import SPEC_KEY_MAPPING
 
 class FeatureManager:
     def __init__(self, webservice_url, webservice_key):
@@ -15,7 +20,8 @@ class FeatureManager:
         self.webservice_key = webservice_key
         self.auth = HTTPBasicAuth(webservice_key, '')
         self.features_data = self.load_features_data()
-    
+        self.spec_key_mapping = SPEC_KEY_MAPPING
+
     def load_features_data(self):
         """Charger les données des features depuis le fichier JSON"""
         try:
@@ -28,36 +34,21 @@ class FeatureManager:
     def map_specification_to_features(self, specifications):
         """Mapper les spécifications du produit vers les features PrestaShop"""
         feature_associations = []
-        
-        # Mapping des clés de spécifications vers les IDs de features
-        feature_mapping = {
-            "Processeur": "9",
-            "Mémoire RAM": "10", 
-            "Type de disques durs": "11",
-            "Disque Dur": "11",  # Alias
-            "Carte Graphique": "12",
-            "Carte graphique": "12",  # Alias
-            "Connecteurs": "13",
-            "Connectivité": "13",  # Alias
-            "Connecteurs FILTER": "13",  # Alias
-            "Clavier": "14",
-            "Audio": "15",
-            "Écran": "16",
-            "Ecran": "16",  # Alias
-            "Ecran tactile": "17",
-            "Taille écran": "18",
-            "Taille Écran": "18",  # Alias
-            "Couleurs": "19",
-            "Ethernet": "20",
-            "Wifi": "21",
-            "Bluetooth": "21"  # Même feature que Wifi
-        }
+        feature_mapping = self.features_data["features"]
         
         for spec_key, spec_value in specifications.items():
-            feature_id = feature_mapping.get(spec_key)
+            normalized_key = self.spec_key_mapping.get(spec_key)
+            
+            if normalized_key is None and spec_key not in self.spec_key_mapping:
+                normalized_key = spec_key
+            
+            if normalized_key is None:
+                print(f"    ⏭️  Feature ignorée (non supportée): {spec_key}")
+                continue
+            
+            feature_id = feature_mapping.get(normalized_key)
             
             if feature_id and feature_id in self.features_data["feature_values"]:
-                # Trouver la valeur de feature correspondante
                 feature_value_id = self.find_feature_value_id(feature_id, spec_value)
                 
                 if feature_value_id:
@@ -68,6 +59,20 @@ class FeatureManager:
                     print(f"    ✅ Feature mappée: {spec_key} -> {spec_value}")
                 else:
                     print(f"    ⚠️  Valeur non trouvée pour {spec_key}: {spec_value}")
+                    
+                # Si c'est un disque dur, on essaie aussi de mapper le stockage
+                if normalized_key == "Type de disques durs":
+                    storage_id = feature_mapping.get("Stockage")
+                    if storage_id:
+                        storage_value_id = self.find_feature_value_id(storage_id, spec_value)
+                        if storage_value_id:
+                            feature_associations.append({
+                                'id': storage_id,
+                                'id_feature_value': storage_value_id
+                            })
+                            print(f"    ✅ Stockage mappé automatiquement: {spec_value}")
+            else:
+                print(f"    ⚠️  Feature non trouvée: {spec_key} → {normalized_key}")
         
         return feature_associations
     
@@ -90,83 +95,10 @@ class FeatureManager:
     def fuzzy_match_feature(self, feature_id, spec_value, feature_values):
         """Matching approximatif pour les valeurs complexes"""
         spec_text = str(spec_value).lower()
-        
-        if feature_id == "9":  # Processeur
-            if "i3" in spec_text: return "46"
-            elif "i5" in spec_text: return "43" 
-            elif "i7" in spec_text: return "42"
-            elif "i9" in spec_text: return "50"
-            elif "ryzen 3" in spec_text: return "56"
-            elif "ryzen 5" in spec_text: return "49"
-            elif "ryzen 7" in spec_text: return "48"
-            elif "celeron" in spec_text: return "47"
-            elif "m2" in spec_text: return "54"
-            elif "m3" in spec_text: return "52"
-            elif "ultra 7" in spec_text: return "44"
-            elif "ultra 5" in spec_text: return "45"
-            elif "ultra 9" in spec_text: return "51"
-            elif "core 5" in spec_text: return "55"
-        
-        elif feature_id == "10":  # RAM
-            if "4 go" in spec_text: return "59"
-            elif "8 go" in spec_text: return "57"
-            elif "16 go" in spec_text: return "58"
-            elif "32 go" in spec_text: return "60"
-            elif "64 go" in spec_text: return "61"
-            elif "24" in spec_text: return "62"
-        
-        elif feature_id == "11":  # Disque dur
-            if "nvme" in spec_text: return "63"
-            elif "ssd" in spec_text: return "65"
-            elif "hdd" in spec_text: return "64"
-        
-        elif feature_id == "12":  # Carte graphique
-            if "intel" in spec_text: return "66"
-            elif "nvidia" in spec_text: return "67"
-            elif "amd" in spec_text: return "68"
-        
-        elif feature_id == "13":  # Connecteurs
-            if "type c" in spec_text or "usb-c" in spec_text: return "69"
-            elif "hdmi" in spec_text: return "70"
-            elif "display" in spec_text: return "71"
-            elif "usb 2.0" in spec_text or "usb 2" in spec_text: return "72"
-        
-        elif feature_id == "14":  # Clavier
-            if "azerty" in spec_text or "français" in spec_text: return "73"
-            elif "backlit" in spec_text or "rétroéclairé" in spec_text: return "74"
-        
-        elif feature_id == "15":  # Audio
-            if "haut-parleurs" in spec_text: return "75"
-            elif "hd audio" in spec_text: return "76"
-            elif "cirrus logic" in spec_text: return "77"
-        
-        elif feature_id == "16" or feature_id == "18":  # Écran / Taille écran
-            if "14" in spec_text: return "78" if feature_id == "16" else "84"
-            elif "15.6" in spec_text or "15,6" in spec_text: return "86"
-            elif "15" in spec_text: return "79" if feature_id == "16" else "83"
-            elif "16" in spec_text: return "80" if feature_id == "16" else "85"
-            elif "13" in spec_text: return "87"
-        
-        elif feature_id == "17":  # Ecran tactile
-            if any(word in spec_text for word in ["oui", "yes", "touch", "tactile"]): 
-                return "81"
-            else: 
-                return "82"
-        
-        elif feature_id == "19":  # Couleurs
-            if "silver" in spec_text or "argent" in spec_text: return "88"
-            elif "noir" in spec_text: return "89"
-            elif "luna grey" in spec_text: return "90"
-            elif "gris arctique" in spec_text: return "92"
-        
-        elif feature_id == "20" or feature_id == "21":  # Ethernet/Wifi
-            if any(word in spec_text for word in ["oui", "yes", "wifi", "ethernet", "lan", "sans fil"]): 
-                return "93" if feature_id == "20" else "95"
-            else: 
-                return "94" if feature_id == "20" else "96"
-        
-        return None
-
+        matcher = FeatureMatcher()
+        result = matcher.fuzzy_match_feature(feature_id, spec_value)
+        return result
+    
 class PrestaShopSynopsisImporter:
     def __init__(self, webservice_url, webservice_key):
         self.webservice_url = webservice_url
@@ -247,13 +179,13 @@ class PrestaShopSynopsisImporter:
         
         # 7. Link rewrite (requis) - avec structure langue
         link_rewrite = SubElement(product, 'link_rewrite')
-        for lang_id in [1, 2]:  # Support français et anglais
+        for lang_id in [1, 3]:  # Support français et anglais
             language = SubElement(link_rewrite, 'language', {'id': str(lang_id)})
             language.text = product_data.get('slug', 'produit')[:128]
         
         # 8. Name (requis) - avec structure langue
         name = SubElement(product, 'name')
-        for lang_id in [1, 2]:
+        for lang_id in [1, 3]:
             language = SubElement(name, 'language', {'id': str(lang_id)})
             language.text = product_data['name'][:128]
         
@@ -280,14 +212,14 @@ class PrestaShopSynopsisImporter:
         
         # Description
         description = SubElement(product, 'description')
-        for lang_id in [1, 2]:
+        for lang_id in [1, 3]:
             language = SubElement(description, 'language', {'id': str(lang_id)})
             desc_text = product_data.get('description', f"Description de {product_data['name']}")
             language.text = desc_text[:8000]
         
         # Description courte
         description_short = SubElement(product, 'description_short')
-        for lang_id in [1, 2]:
+        for lang_id in [1, 3]:
             language = SubElement(description_short, 'language', {'id': str(lang_id)})
             short_desc = product_data.get('description', '')[:400]
             language.text = short_desc if short_desc else f"Produit de qualité {product_data['name']}"
@@ -298,9 +230,13 @@ class PrestaShopSynopsisImporter:
         
         # Reference
         reference = SubElement(product, 'reference')
-        ref = product_data.get('reference', f"REF{int(time.time())}")[:32]
+        ref = product_data.get('reference')
+        if not ref:
+            raise ValueError("La référence du produit est requise")
+           # fin d'execution
         reference.text = ref
-        
+    
+
         # Tax rules group
         id_tax_rules_group = SubElement(product, 'id_tax_rules_group')
         id_tax_rules_group.text = '1'
@@ -499,13 +435,19 @@ class DugaSynopsisImporter(PrestaShopSynopsisImporter):
                 print(f"    ❌ Échec du téléchargement")
                 return False
 
+            # Convertir et optimiser l'image
+            processed_image = self._process_image(image_data)
+            if not processed_image:
+                print(f"    ❌ Impossible de traiter l'image")
+                return False
+
             filename = f"temp_image_{product_id}_{image_index}.jpg"
             with open(filename, 'wb') as f:
-                f.write(image_data)
+                f.write(processed_image)
 
             upload_url = f"{self.webservice_url}/api/images/products/{product_id}"
             with open(filename, 'rb') as f:
-                files = {'image': f}
+                files = {'image': (f'product_{image_index}.jpg', f, 'image/jpeg')}
                 upload_response = requests.post(upload_url, auth=self.auth, files=files, timeout=30)
 
             os.remove(filename)
@@ -514,50 +456,90 @@ class DugaSynopsisImporter(PrestaShopSynopsisImporter):
                 print(f"    ✅ Image {image_index} uploadée")
                 return True
             else:
-                print(f"    ❌ Erreur upload ({upload_response.status_code})")
+                print(f"    ❌ Erreur upload ({upload_response.status_code}): {upload_response.text}")
                 return False
 
         except Exception as e:
-            print(f"    ❌ Erreur image: {e}")
+            print(f"    ❌ Erreur: {e}")
+            import traceback
+            traceback.print_exc()
             return False
-    
-    def create_stock_availability(self, product_id, quantity=10):
+
+    def _process_image(self, image_data):
+        """Convertir et optimiser l'image pour PrestaShop"""
+        try:
+            # Ouvrir l'image avec PIL
+            img = Image.open(io.BytesIO(image_data))
+            
+            # Convertir en RGB (enlève l'alpha channel si présent)
+            if img.mode in ('RGBA', 'LA', 'P'):
+                background = Image.new('RGB', img.size, (255, 255, 255))
+                if img.mode == 'P':
+                    img = img.convert('RGBA')
+                background.paste(img, mask=img.split()[-1] if img.mode in ('RGBA', 'LA') else None)
+                img = background
+            elif img.mode != 'RGB':
+                img = img.convert('RGB')
+            
+            # Redimensionner si trop grande (max 2000px)
+            max_size = 2000
+            if img.width > max_size or img.height > max_size:
+                img.thumbnail((max_size, max_size), Image.Resampling.LANCZOS)
+                print(f"    🔄 Image redimensionnée: {img.size}")
+            
+            # Sauvegarder en JPEG optimisé
+            output = io.BytesIO()
+            img.save(output, format='JPEG', quality=85, optimize=True)
+            output.seek(0)
+            
+            return output.read()
+            
+        except Exception as e:
+            print(f"    ⚠️ Erreur traitement image: {e}")
+            return None
+
+    def get_stock_available_id(self,product_id):
+        url = f"{self.webservice_url}/api/stock_availables/?filter[id_product]={product_id}"
+        response = requests.get(url, auth=self.auth)
+        if response.status_code != 200:
+            print(f"❌ Erreur récupération stock_available ID: {response.status_code}")
+            return None
+        tree = fromstring(response.content)
+        stock_available_element = tree.find('.//stock_available')
+        stock_id = stock_available_element.attrib['id']
+        return stock_id
+
+    def update_product_quantity(self,stock_id, new_quantity):
+        url = f"{self.webservice_url}/api/stock_availables/{stock_id}"
+        # Get current stock_available XML
+        response = requests.get(url, auth=self.auth)
+        tree = fromstring(response.content)
+        
+        quantity_tag = tree.find('.//quantity')
+        quantity_tag.text = str(new_quantity)
+        
+        # Convert XML to string
+        updated_xml = tostring(tree, encoding='utf-8')
+        
+        headers = {'Content-Type': 'application/xml'}
+        response = requests.put(url, auth=self.auth, data=updated_xml, headers=headers)
+        return response.status_code, response.content
+
+    def update_stock_availability(self, product_id, quantity=10):
         """Créer le stock pour le produit"""
         try:
-            stock_data = {
-                "stock_available": {
-                    "id_product": str(product_id),
-                    "id_product_attribute": "0",
-                    "id_shop": "1",
-                    "id_shop_group": "0",
-                    "quantity": str(quantity),
-                    "physical_quantity": str(quantity),
-                    "reserved_quantity": "0",
-                    "depends_on_stock": "0",
-                    "out_of_stock": "2",
-                    "location": ""
-                }
-            }
+            stock_id = self.get_stock_available_id(product_id)
+            if not stock_id:
+                print(f"❌ Stock disponible non trouvé pour le produit ID {product_id}")
+                return False
             
-            # Convertir en XML
-            prestashop = Element('prestashop')
-            stock_available = SubElement(prestashop, 'stock_available')
-            
-            for key, value in stock_data["stock_available"].items():
-                elem = SubElement(stock_available, key)
-                elem.text = value
-            
-            xml_string = tostring(prestashop, encoding='utf-8')
-            url = f"{self.webservice_url}/api/stock_availables"
-            headers = {'Content-Type': 'application/xml'}
-            
-            response = requests.post(url, auth=self.auth, data=xml_string, headers=headers, timeout=20)
-            
-            if response.status_code == 201:
-                print(f"✅ Stock créé: {quantity} unités")
+            status_code, response_content = self.update_product_quantity(stock_id, quantity)
+            if status_code in (200, 201):
+                print(f"✅ Stock mis à jour pour le produit ID {product_id} à {quantity}")
                 return True
             else:
-                print(f"❌ Erreur création stock: {response.status_code}")
+                print(f"❌ Erreur mise à jour stock: {status_code}")
+                print(f"    Détails: {response_content.decode('utf-8')}")
                 return False
                 
         except Exception as e:
@@ -593,7 +575,7 @@ class DugaSynopsisImporter(PrestaShopSynopsisImporter):
                     print(f"✅ Produit créé: ID {product_id}")
 
                     # Créer le stock
-                    stock_success = self.create_stock_availability(product_id)
+                    stock_success = self.update_stock_availability(product_id)
                     if not stock_success:
                         print(f"⚠️  Problème avec le stock")
 
@@ -679,32 +661,44 @@ class ImageDownloader:
         """Télécharger une image avec retry"""
         for attempt in range(max_retries):
             try:
-                headers = {'User-Agent': 'Mozilla/5.0'}
-                response = requests.get(image_url, headers=headers, timeout=30)
+                headers = {
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+                }
+                response = requests.get(image_url, headers=headers, timeout=30, verify=True)
                 response.raise_for_status()
                 
-                if 'image' in response.headers.get('content-type', ''):
+                # Vérifier que c'est bien une image
+                content_type = response.headers.get('content-type', '').lower()
+                if 'image' in content_type or any(ext in image_url.lower() for ext in ['.jpg', '.jpeg', '.png', '.webp', '.gif']):
+                    print(f"    📥 Image téléchargée: {len(response.content)} bytes")
                     return response.content
                 else:
-                    print(f"    ⚠️ URL pas une image: {image_url}")
+                    print(f"    ⚠️ Content-Type inattendu: {content_type}")
                     
             except Exception as e:
-                print(f"    ⚠️ Tentative {attempt + 1} échouée: {e}")
+                print(f"    ⚠️ Tentative {attempt + 1}/{max_retries} échouée: {e}")
                 if attempt < max_retries - 1:
                     time.sleep(2)
         
         return None
-
+    
 def main():
     import argparse
-
+    is_checked= input("have you checked image order ? y or n: ")
+    is_category_checked= input("have you checked category mapping file name_to_id_map.json ? y or n: ")
+    if is_category_checked.lower() != 'y':
+        print("please check category mapping file name_to_id_map.json before running the script")
+        return
+    if is_checked.lower() != 'y':
+        print("please check image order before running the script")
+        return
     parser = argparse.ArgumentParser()
     parser.add_argument('--limit', type=int, help='Limiter le nombre de produits')
     parser.add_argument('--start', type=int, default=0, help='Commencer à partir de')
     args = parser.parse_args()
 
-    WEBSERVICE_URL = "http://localhost:8001"
-    WEBSERVICE_KEY = "3NNZCPREEERULH2V4GEIY8ZLD4FCCC3H"
+    WEBSERVICE_URL = "https://laboiteatech.ma/"
+    WEBSERVICE_KEY = "CLEWEBSERVICE123ADMIN&LAB&MA&TH!"
 
     importer = DugaSynopsisImporter(WEBSERVICE_URL, WEBSERVICE_KEY)
     json_file = "products_data.json"
@@ -713,6 +707,10 @@ def main():
         importer.import_products(json_file, limit=args.limit, start_from=args.start)
     else:
         importer.import_products(json_file, start_from=args.start)
+    # Done inserting rewrite products_data.json with empty json array .
+    with open(json_file, 'w', encoding='utf-8') as f:
+        json.dump([], f, ensure_ascii=False, indent=4)
+    
 
 if __name__ == "__main__":
     main()

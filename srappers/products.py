@@ -56,10 +56,17 @@ class DugaScraper:
             if title_element:
                 product_data['name'] = title_element.get_text(strip=True)
             
-            # Référence (SKU)
+            # Référence (SKU) - Check multiple locations
             reference_element = soup.find('p', string=re.compile(r'Référence:', re.IGNORECASE))
             if reference_element:
                 product_data['reference'] = reference_element.get_text(strip=True).replace('Référence:', '').strip()
+            else:
+                # Try alternative location in duga-product-variations-brand
+                refs_parent = soup.find('div', class_='duga-product-variations-brand')
+                if refs_parent:
+                    ref_p = refs_parent.find('p')
+                    if ref_p:
+                        product_data['reference'] = ref_p.get_text(strip=True).replace('Référence:', '').strip()
             
             # Catégorie
             category_element = soup.find('span', class_='loop-product-categories')
@@ -143,7 +150,9 @@ class DugaScraper:
                 images.append(img['src'])
         
         # Éliminer les doublons
-        return list(set(images))
+        out =  list(set(images))
+        out.reverse()  # Pour garder l'ordre d'apparition
+        return out
     
     def extract_specifications_improved(self, soup):
         """Extrait les spécifications techniques de la structure ul.duga-product-specs-attributes"""
@@ -257,8 +266,40 @@ def main():
     
     # Liste des URLs à scraper
     urls = [
-        "https://duga.ma/pc-portable/ordinateur-portable-hp-15-dw3019nk-i3-11th-2r0n2ea/",
+        # "https://duga.ma/pc-portable/ordinateur-portable-hp-15-dw3019nk-i3-11th-2r0n2ea/",
         # Ajoutez d'autres URLs ici
+        # "https://duga.ma/pc-portable/dell-ordinateur-portable-pro-16-pc16250-intel-core-5-120u-8-go-512-go-ssd-ubuntu-gris-36m-dp16-c5-fd/"
+    # "https://duga.ma/pc-portable/lenovo-ordinateur-portable-thinkpad-x1-carbon-14-ultra-7-32gb-1tb-ssd-w11p-21kc001sfe/"
+    # "https://duga.ma/pc-portable/asus-ordinateur-portable-zenbook-duo-ux8406ca-14-u9-oled-wqxga-32go-2to-ssd-w11h-double-ecran-tactile-et-clavier-detachable-90nb14x1-m003a0/"
+    
+    # "https://duga.ma/ordinateurs/pc-de-bureau/dell-ordinateur-tout-en-un-pro-24-qc24251-intel-i5-14500t-8go-512-go-ssd-wifi-bluetooth-ubuntu-noir-36m-dl-qc24251-aio/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/lenovo-ordinateur-tout-en-un-thinkcentre-neo-50a-24-aio-gen-5-intel-5-16gb-512-gb-ssd-freedos-12sc000qfm/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-lenovo-thinkcentre-neo-50t-gen-5-i5-14th-12ud00byfm/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-dell-plus-ebt2250-tour-ultra-7-s2-dl-ebt2250-rtx8gb/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-centrale-avec-ecran/ordinateur-de-bureau-hp-pro-400-g9-tour-ecran-hp-p22v-99q96et/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-dell-vostro-3030-mt-14th-i5-vostrodt3030-i5-fd/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-lenovo-thinkcentre-neo-50t-gen-5-i7-14th-12ud009xfm/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-lenovo-thinkcentre-neo-50t-gen-5-i5-13th-12ud00bufm/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-dell-vostro-dt-3888-i5-10th-n603vd3888emea01/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-dell-vostro-3030-mt-14th-i7-n2016vdt3030mt_ubu/"
+#  "https://duga.ma/ordinateurs/pc-de-bureau/unite-centrale-avec-ecran/ordinateur-de-bureau-gaming-msi-mag-shield-m301-i5-14th-ecran-msi-mp223-22-fhd-bu_msi3013/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-centrale-avec-ecran/ordinateur-de-bureau-gaming-msi-mag-shield-m301-i7-14th-ecran-msi-mp223-22-fhd-bu_msi3012/"
+    # "https://duga.ma/ordinateurs/serveurs/serveur-dell-poweredge-r760xs-emea_per760xs1flexi_/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-lenovo-thinkcentre-neo-50q-gen-4-tiny-12ln005sfm/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-centrale-avec-ecran/ordinateur-de-bureau-hp-pro-290-g9-tour-ecran-hp-p22v-g5-a55a1et/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-centrale-avec-ecran/ordinateur-de-bureau-hp-pro-400-g9-tour-ecran-hp-p22v-99n22et/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-dell-optiplex-7020-mt-14th-i7-dl-op7020plus-i7-fd/",
+# "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-dell-vostro-3910-12th-i7-tour-n7610vdt3910emea_ubu/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-lenovo-thinkcentre-neo-50t-g5-12ud0095fm/"
+    # "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-hp-pro-tower-400-g9-i7-13th-99q83et/",
+    # "https://duga.ma/ordinateurs/moniteur-asus-34-led-rog-strix-xg349c-4711081024064/", 
+
+    "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-gaming-razer-tomahawk-atk-i7-14th-bu_msi3080/",
+    "https://duga.ma/ordinateurs/pc-de-bureau/unite-centrale-avec-ecran/ordinateur-de-bureau-hp-pro-tour-290-g9-ecran-hp-p22v-22-6u6x1es/",
+    "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-gaming-msi-mag-shield-m301-i5-14th-bu_msi3013/",
+    "https://duga.ma/ordinateurs/pc-de-bureau/unite-central/ordinateur-de-bureau-gaming-msi-mag-shield-m301-i7-14th-bu_msi3012/",
+    "https://duga.ma/ordinateurs/pc-de-bureau/unite-centrale-avec-ecran/ordinateur-de-bureau-hp-pro-400-g9-mt-5j324es/",
+
     ]
     
     # Scraping des produits

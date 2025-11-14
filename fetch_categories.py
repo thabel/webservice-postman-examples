@@ -22,25 +22,28 @@ def fetch_all_categories(webservice_url, webservice_key):
             
             category_map = {}
             name_to_id_map = {}  # Nouveau: mapping nom -> ID
-            
+            print("categories", categories)
             for category in categories:
                 category_id = category.get('id')
                 parent_id = category.get('id_parent')
                 
                 # Extraire le nom (format PrestaShop avec multiples langues)
-                name_data = category.get('name', [])
+                name_data = category.get('name')
                 category_name = "Nom non trouvé"
-                
+                pass
                 if isinstance(name_data, list):
                     # Format: [{"id": 1, "value": "Nom"}, {"id": 2, "value": "Nom"}]
                     for lang in name_data:
                         if lang.get('id') == 1:  # Français
                             category_name = lang.get('value', 'Nom non trouvé')
                             break
+                elif isinstance(name_data, str):
+                    category_name = name_data
                 elif isinstance(name_data, dict):
                     # Autre format possible
                     category_name = str(name_data)
-                
+                elif not name_data:
+                    category_name = "Nom non trouvé"
                 category_map[category_id] = {
                     'name': category_name.lower().strip(),
                     'parent_id': parent_id
@@ -73,8 +76,8 @@ def fetch_all_categories(webservice_url, webservice_key):
 
 # Exécution
 if __name__ == "__main__":
-    WEBSERVICE_URL = "http://localhost:8001"
-    WEBSERVICE_KEY = "3NNZCPREEERULH2V4GEIY8ZLD4FCCC3H"
+    WEBSERVICE_URL = "https://laboiteatech.ma/"
+    WEBSERVICE_KEY = "CLEWEBSERVICE123ADMIN&LAB&MA&TH!"
     
     category_map, name_to_id_map = fetch_all_categories(WEBSERVICE_URL, WEBSERVICE_KEY)
     
