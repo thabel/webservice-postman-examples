@@ -1,100 +1,133 @@
 {
     "features": {
-        "Processeur": "9",
-        "Mémoire RAM": "10",
-        "Type de disques durs": "11",
-        "Carte graphique": "12",
-        "Connecteurs": "13",
-        "Clavier": "14",
-        "Audio": "15",
-        "Ecran": "16",
-        "Ecran tactile": "17",
-        "Taille écran": "18",
-        "Couleurs": "19",
-        "Ethernet": "20",
-        "Wifi": "21"
+        "Composition": "1",
+        "Property": "2",
+        "Processeur": "3",
+        "Mémoire RAM": "4",
+        "Type de disques durs": "5",
+        "Carte graphique": "6",
+        "Système d'exploitation": "7",
+        "Connecteurs": "8",
+        "Clavier": "9",
+        "Audio": "10",
+        "Ecran": "11",
+        "Ecran tactile": "12",
+        "Taille écran": "13",
+        "Couleurs": "14",
+        "Ethernet": "15",
+        "Wifi": "16"
     },
     "feature_values": {
+        "1": {
+            "1": "Polyester",
+            "2": "Laine",
+            "3": "Ceramic",
+            "4": "Coton",
+            "5": "Recycled cardboard",
+            "6": "Matt paper"
+        },
+        "2": {
+            "7": "Long sleeves",
+            "8": "Short sleeves",
+            "9": "Removable cover",
+            "10": "120 pages"
+        },
+        "3": {
+            "11": "Intel Core i7",
+            "12": "Intel Core i5",
+            "13": "Intel Core Ultra 7",
+            "14": "Intel Core Ultra 5",
+            "15": "Intel Core i3",
+            "16": "Intel Celeron",
+            "17": "AMD Ryzen 7",
+            "18": "AMD Ryzen 5",
+            "19": "Intel Core i9",
+            "20": "Intel Core Ultra 9",
+            "21": "Apple M3",
+            "22": "Intel série N",
+            "23": "Apple M2",
+            "24": "Intel Core 5",
+            "25": "AMD Ryzen 3"
+        },
+        "4": {
+            "26": "8 Go",
+            "27": "16 Go",
+            "28": "4 Go",
+            "29": "32 Go",
+            "30": "64 Go",
+            "31": "24Go"
+        },
+        "5": {
+            "32": "SSD Nvme",
+            "33": "HDD SATA",
+            "34": "SSD"
+        },
+        "6": {
+            "35": "Intel",
+            "36": "Nvidia",
+            "37": "AMD"
+        },
+        "7": {
+            "38": "Windows",
+            "39": "FreeDos (Sans Windows)",
+            "40": "Windows 11 Pro",
+            "41": "Linux",
+            "42": "Windows 11",
+            "43": "Windows 11 Home",
+            "44": "Linux UBUNTU",
+            "45": "UBUNTU",
+            "46": "macOS Sequoia",
+            "47": "macOS",
+            "48": "Windows 10",
+            "49": "Ubuntu Linux 20.04",
+            "50": "Windows 10 Pro",
+            "51": "Windows 10 Famille 64"
+        },
+        "8": {
+            "52": "USB Type C",
+            "53": "HDMI",
+            "54": "DISPLAY",
+            "55": "USB 2.0"
+        },
         "9": {
-            "42": "Intel Core i7",
-            "43": "Intel Core i5",
-            "44": "Intel Core Ultra 7",
-            "45": "Intel Core Ultra 5",
-            "46": "Intel Core i3",
-            "47": "Intel Celeron",
-            "48": "AMD Ryzen 7",
-            "49": "AMD Ryzen 5",
-            "50": "Intel Core i9",
-            "51": "Intel Core Ultra 9",
-            "52": "Apple M3",
-            "53": "Intel série N",
-            "54": "Apple M2",
-            "55": "Intel Core 5",
-            "56": "AMD Ryzen 3"
+            "56": "Clavier AZERTY Français",
+            "57": "Backlit"
         },
         "10": {
-            "57": "8 Go",
-            "58": "16 Go",
-            "59": "4 Go",
-            "60": "32 Go",
-            "61": "64 Go",
-            "62": "24Go"
+            "58": "Doubles haut-parleurs",
+            "59": "High Definition (HD) Audio",
+            "60": "Cirrus Logic® CS42L43"
         },
         "11": {
-            "63": "SSD Nvme",
-            "64": "HDD SATA",
-            "65": "SSD"
+            "61": "14\" pouces",
+            "62": "15 pouces",
+            "63": "16\""
         },
         "12": {
-            "66": "Intel",
-            "67": "Nvidia",
-            "68": "AMD"
+            "64": "Oui",
+            "65": "Non"
         },
         "13": {
-            "69": "USB Type C",
-            "70": "HDMI",
-            "71": "DISPLAY",
-            "72": "USB 2.0"
+            "66": "15 pouces",
+            "67": "14 pouces",
+            "68": "16 pouces",
+            "69": "15.6 pouce",
+            "70": "13 pouces"
         },
         "14": {
-            "73": "Clavier AZERTY Français",
-            "74": "Backlit"
+            "71": "Silver",
+            "72": "Noir",
+            "73": "Luna Grey",
+            "74": "Argent",
+            "75": "Gris arctique"
         },
         "15": {
-            "75": "Doubles haut-parleurs",
-            "76": "High Definition (HD) Audio",
-            "77": "Cirrus Logic® CS42L43"
+            "76": "Oui",
+            "77": "Non"
         },
         "16": {
-            "78": "14\" pouces",
-            "79": "15 pouces",
-            "80": "16\""
-        },
-        "17": {
-            "81": "Oui",
-            "82": "Non"
-        },
-        "18": {
-            "83": "15 pouces",
-            "84": "14 pouces",
-            "85": "16 pouces",
-            "86": "15.6 pouce",
-            "87": "13 pouces"
-        },
-        "19": {
-            "88": "Silver",
-            "89": "Noir",
-            "90": "Luna Grey",
-            "91": "Argent",
-            "92": "Gris arctique"
-        },
-        "20": {
-            "93": "Oui",
-            "94": "Non"
-        },
-        "21": {
-            "95": "Oui",
-            "96": "Non"
+            "78": "Oui",
+            "79": "Non"
         }
     }
 }
